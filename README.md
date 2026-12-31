@@ -6,8 +6,10 @@ Arabic guide to Egyptian government paperwork. For each procedure it lists the d
 
 ## What is in here
 
-- `index.html` — the whole site: markup, styles and data in one file, no build step, no dependencies, no tracking.
-- `data.json` — the same records in plain JSON, if you want to reuse them.
+- `index.html` — the whole site: markup, styles, data and the search script in one file, no build step, no tracking.
+- `data.json` — the same records in plain JSON, if you want to reuse them. It mirrors the records in `index.html`; when one changes, change both.
+- `fonts/` — IBM Plex Sans Arabic (SIL Open Font License), self-hosted woff2, Arabic and Latin subsets for 400/600/700.
+- `assets/` — the two photographs, two widths each, from Pexels under their free licence (credited in the page footer).
 
 ## The rules the content follows
 
@@ -17,6 +19,10 @@ Arabic guide to Egyptian government paperwork. For each procedure it lists the d
 - The last word belongs to the official page, and the page says that.
 
 Facts checked 22 December 2026. Ten procedures: national ID, birth certificate, death certificate, passport, criminal record, driving licence, tax card, commercial register, power of attorney, family record.
+
+## Reading size and touch targets
+
+Body text is 19px on every screen (16px for secondary lines), headings scale from 26px, and every link, button and row that a finger has to hit is at least 44px tall. That is the floor the page is measured against: nothing under 14px, nothing tappable under 44px, at 320px wide and up.
 
 ## Run it
 

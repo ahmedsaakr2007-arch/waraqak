@@ -9,441 +9,845 @@
 <meta property="og:title" content="ورقك — المستندات والرسوم والخطوات">
 <meta property="og:description" content="المستندات والرسوم والخطوات لكل ورقة حكومية، وكل معلومة جنبها مصدرها الرسمي وتاريخ فحصها.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23fff'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23251f21'%3E%D9%88%3C/text%3E%3Ccircle cx='44' cy='20' r='7' fill='none' stroke='%2373a89a' stroke-width='4'/%3E%3C/svg%3E">
+<meta property="og:image" content="https://ahmedsaakr2007-arch.github.io/waraqak/assets/hero-papers-1200.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23fff'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23251f21'%3E%D9%88%3C/text%3E%3Ccircle cx='44' cy='20' r='7' fill='none' stroke='%231d6a5c' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/plex-ar-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/plex-ar-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root {
-  --ink: #251f21; --ink-2: #585254; --ink-4: #c0bebf;
-  --hairline: #eae9ea; --teal: #73a89a; --page: #ffffff;
+@font-face {
+  font-family: 'IBM Plex Sans Arabic'; font-style: normal; font-weight: 400; font-display: swap;
+  src: url(fonts/plex-ar-400-arabic.woff2) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
 }
-* { box-sizing: border-box; }
-html, body { margin: 0; }
-body {
-  background: var(--page); color: var(--ink);
-  font-family: "Segoe UI", "Noto Naskh Arabic", "Geeza Pro", "Tahoma", system-ui, sans-serif;
-  font-size: 14px; line-height: 24px; -webkit-text-size-adjust: 100%;
+@font-face {
+  font-family: 'IBM Plex Sans Arabic'; font-style: normal; font-weight: 400; font-display: swap;
+  src: url(fonts/plex-ar-400-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
-.page { max-width: 1040px; margin: 0 auto; padding: 24px 24px 64px; }
-h1 { margin: 0; font-size: 28px; line-height: 1.2; letter-spacing: -0.02em; }
-.intro { margin: 12px 0 0; font-size: 15px; line-height: 26px; color: var(--ink); max-width: 62ch; }
-.search { margin: 24px 0 0; }
-.search label { display: block; font-size: 12px; color: var(--ink-2); margin-bottom: 8px; }
-.search input {
-  width: 100%; min-height: 52px; padding: 14px 16px; font: inherit; font-size: 16px;
-  color: var(--ink); background: var(--page); border: 1px solid var(--hairline); border-radius: 4px;
-  outline: none; text-overflow: ellipsis; transition: border-color 160ms ease, box-shadow 160ms ease;
+@font-face {
+  font-family: 'IBM Plex Sans Arabic'; font-style: normal; font-weight: 600; font-display: swap;
+  src: url(fonts/plex-ar-600-arabic.woff2) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
 }
-.search input::placeholder { color: var(--ink-4); text-overflow: ellipsis; }
-.search input:focus { border-color: var(--teal); box-shadow: 0 0 0 3px rgba(115,168,154,.22); }
-.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-.chip {
-  appearance: none; font: inherit; font-size: 13px; line-height: 1; min-height: 44px; padding: 12px 14px;
-  color: var(--ink); background: var(--page); border: 1px solid var(--hairline); border-radius: 4px; cursor: pointer;
-  transition: border-color 140ms ease;
+@font-face {
+  font-family: 'IBM Plex Sans Arabic'; font-style: normal; font-weight: 600; font-display: swap;
+  src: url(fonts/plex-ar-600-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
-.chip:hover { border-color: var(--ink-4); }
-.chip[aria-pressed="true"] { border-color: var(--teal); color: var(--teal); font-weight: 600; }
-.note { border: 1px solid var(--hairline); border-radius: 12px; padding: 14px 16px; margin-top: 24px; }
-.note h4 { margin: 0 0 8px; font-size: 13px; font-weight: 600; }
-.note p { margin: 0; }
-.count { margin: 20px 0 0; font-size: 13px; color: var(--ink-2); }
-.card {
-  margin-top: 20px; padding: 20px; border: 1px solid var(--hairline); border-radius: 24px;
-  animation: rise 420ms cubic-bezier(.22,1,.36,1) both;
+@font-face {
+  font-family: 'IBM Plex Sans Arabic'; font-style: normal; font-weight: 700; font-display: swap;
+  src: url(fonts/plex-ar-700-arabic.woff2) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
 }
-@keyframes rise { from { transform: translateY(16px); } to { transform: none; } }
-.card-head { margin-bottom: 4px; }
-.num { font-size: 12px; font-weight: 600; color: var(--teal); letter-spacing: .06em; }
-.card h2 { margin: 4px 0 14px; font-size: 22px; line-height: 1.25; letter-spacing: -0.02em; }
-.meta { margin: 0; display: grid; gap: 10px; }
-.meta > div { display: grid; gap: 2px; }
-.meta dt { font-size: 12px; color: var(--ink-2); }
-.meta dd { margin: 0; font-size: 14px; line-height: 24px; }
-.block { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--hairline); }
-.block:first-of-type { margin-top: 4px; padding-top: 0; border-top: 0; }
-.block h3 { margin: 0 0 10px; font-size: 13px; font-weight: 600; letter-spacing: .02em; }
-.list, .steps { margin: 0; padding-inline-start: 20px; display: grid; gap: 8px; font-size: 14px; line-height: 24px; }
-.lead { margin: 0; font-size: 15px; font-weight: 600; }
-.note-text { margin: 10px 0 0; font-size: 14px; line-height: 24px; }
-.facts { margin: 0; display: grid; gap: 8px; }
-.fact { display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: baseline; }
-.fact dt { font-size: 13px; color: var(--ink-2); }
-.fact dd { margin: 0; font-size: 14px; font-weight: 600; text-align: end; }
-.source { margin: 10px 0 0; font-size: 12px; line-height: 20px; color: var(--ink-2); }
-.source a { color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--hairline); text-underline-offset: 2px; }
-.source a:hover { color: var(--ink); text-decoration-color: currentColor; }
-.empty { margin-top: 20px; padding: 20px; border: 1px solid var(--hairline); border-radius: 24px; display: grid; gap: 12px; justify-items: start; }
-.empty p { margin: 0; }
-footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--hairline); font-size: 12px; line-height: 20px; color: var(--ink-2); }
-footer a { color: var(--ink-2); }
-@media (min-width: 768px) {
-  .page { padding: 36px 36px 80px; }
-  h1 { font-size: 36px; }
-  .card { padding: 28px; }
-  .card h2 { font-size: 26px; }
-  .meta { grid-template-columns: 1fr 1fr; gap: 20px; }
-  .search input { font-size: 17px; }
+@font-face {
+  font-family: 'IBM Plex Sans Arabic'; font-style: normal; font-weight: 700; font-display: swap;
+  src: url(fonts/plex-ar-700-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
-@media (prefers-reduced-motion: reduce) { .card { animation: none; } }
+
+
+:root{
+  --ink:#1b1718; --ink-2:#565051; --ink-3:#7a7375;
+  --teal:#1d6a5c; --teal-mid:#2f8474; --teal-soft:#eaf3f0;
+  --hair:#e5e1e1; --hair-2:#d3cece; --page:#fff;
+  --radius:20px; --wrap:1120px;
+}
+*{box-sizing:border-box}
+[hidden]{display:none !important}
+html{scroll-behavior:smooth}
+html,body{margin:0}
+body{
+  background:var(--page); color:var(--ink);
+  font-family:"IBM Plex Sans Arabic","Segoe UI","Noto Naskh Arabic","Geeza Pro",Tahoma,system-ui,sans-serif;
+  font-size:19px; line-height:1.65; -webkit-text-size-adjust:100%;
+  text-rendering:optimizeLegibility;
+}
+img{max-width:100%; height:auto; display:block}
+a{color:var(--teal); text-decoration-thickness:1px; text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--teal); outline-offset:3px; border-radius:6px}
+.skip{position:absolute; inset-inline-start:8px; top:-60px; z-index:60; background:var(--ink); color:#fff;
+  padding:12px 18px; border-radius:10px; font-size:17px; text-decoration:none; min-height:48px; display:flex; align-items:center}
+.skip:focus{top:8px}
+
+/* bar */
+.bar{position:sticky; top:0; z-index:50; background:rgba(255,255,255,.92); backdrop-filter:saturate(1.2) blur(8px);
+  border-bottom:1px solid var(--hair)}
+.bar-in{max-width:var(--wrap); margin:0 auto; padding:0 20px; min-height:60px; display:flex; align-items:center; gap:18px; justify-content:space-between}
+.brand{display:inline-flex; align-items:center; min-height:44px; font-weight:700; font-size:21px; color:var(--ink); text-decoration:none; letter-spacing:-.01em}
+.brand span{color:var(--teal)}
+.bar-nav{display:flex; gap:4px}
+.bar-nav a{display:flex; align-items:center; min-height:44px; padding:0 12px; font-size:17px; color:var(--ink-2); text-decoration:none; border-radius:10px}
+.bar-nav a:hover{background:var(--teal-soft); color:var(--ink)}
+
+.page{max-width:var(--wrap); margin:0 auto; padding:20px 20px 64px}
+
+/* hero */
+.hero{display:grid; gap:24px; padding:16px 0 8px}
+.kicker{margin:0 0 6px; font-size:16px; font-weight:600; color:var(--teal); letter-spacing:.01em}
+h1{margin:0; font-size:clamp(30px,8.2vw,46px); line-height:1.22; letter-spacing:-.02em; font-weight:700; text-wrap:balance}
+.intro{margin:14px 0 0; font-size:19px; line-height:1.6; color:var(--ink-2); max-width:60ch}
+.trust{margin:12px 0 0; font-size:16px; line-height:1.6; color:var(--ink-3)}
+.hero-media{margin:0}
+.hero-media img{border-radius:var(--radius); aspect-ratio:3/2; object-fit:cover; object-position:50% 42%; width:100%}
+.hero-media figcaption{margin-top:8px; font-size:16px; color:var(--ink-3)}
+
+/* search */
+.search{margin:22px 0 0}
+.search label{display:block; font-size:17px; font-weight:600; margin-bottom:8px}
+.search-box{position:relative}
+.search input{
+  width:100%; min-height:60px; padding-block:16px; padding-inline:56px 18px; font:inherit; font-size:19px;
+  color:var(--ink); background:var(--page); border:1.5px solid var(--hair-2); border-radius:14px;
+  outline:none; transition:border-color .15s ease, box-shadow .15s ease;
+}
+.search input::placeholder{color:var(--ink-3)}
+.search input:focus{border-color:var(--teal); box-shadow:0 0 0 4px rgba(29,106,92,.14)}
+.search-ico{position:absolute; inset-inline-start:18px; top:50%; transform:translateY(-50%); color:var(--ink-3); pointer-events:none}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:12px}
+.chip{appearance:none; font:inherit; font-size:17px; min-height:46px; padding:10px 16px; color:var(--ink);
+  background:var(--page); border:1.5px solid var(--hair-2); border-radius:999px; cursor:pointer; transition:border-color .12s, background .12s}
+.chip:hover{border-color:var(--teal); background:var(--teal-soft)}
+.chip[aria-pressed="true"]{border-color:var(--teal); background:var(--teal-soft); color:var(--teal); font-weight:600}
+
+.stats{display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:26px 0 0; padding:16px 4px;
+  border-top:1px solid var(--hair); border-bottom:1px solid var(--hair)}
+.stats > div{display:grid; gap:2px}
+.stat-n{font-size:24px; font-weight:700; color:var(--ink); font-variant-numeric:tabular-nums; line-height:1.2}
+.stat-l{font-size:16px; color:var(--ink-2)}
+
+/* layout */
+.layout{display:grid; gap:28px; margin-top:28px}
+.contents{margin:0}
+.contents h2, .method h2{margin:0 0 12px; font-size:26px; line-height:1.3; letter-spacing:-.01em}
+.toc{list-style:none; margin:0; padding:0; border-top:1px solid var(--hair)}
+.toc li{border-bottom:1px solid var(--hair)}
+.toc a{display:grid; grid-template-columns:auto 1fr auto; align-items:center; gap:12px; min-height:60px;
+  padding:10px 4px; text-decoration:none; color:var(--ink)}
+.toc a:hover{background:var(--teal-soft)}
+.toc li.is-current a{background:var(--teal-soft)}
+.toc li.is-current .toc-title{font-weight:600; color:var(--teal)}
+.toc-num{font-size:16px; font-weight:600; color:var(--teal); font-variant-numeric:tabular-nums}
+.toc-title{font-size:19px; line-height:1.35}
+.tag{display:inline-flex; align-items:center; font-size:16px; line-height:1.3; padding:4px 10px; border-radius:999px; white-space:nowrap}
+.tag-ok{background:var(--teal-soft); color:var(--teal)}
+.tag-part{background:#f4f1e6; color:#6b5a1f}
+.tag-no{background:#f2eeee; color:#6a5f60}
+
+/* cards */
+.card{margin:0 0 24px; padding:22px 20px; border:1px solid var(--hair); border-radius:var(--radius); scroll-margin-top:76px}
+.card-head{display:grid; grid-template-columns:auto 1fr; align-items:baseline; gap:10px 12px}
+.num{font-size:17px; font-weight:700; color:var(--teal); background:var(--teal-soft); border-radius:10px; padding:2px 10px; font-variant-numeric:tabular-nums}
+.card h2{margin:0; font-size:clamp(24px,6.2vw,30px); line-height:1.28; letter-spacing:-.02em}
+.tags{grid-column:1 / -1; margin:0}
+.facts{margin:16px 0 0; display:grid; gap:14px}
+.facts > div{display:grid; gap:2px}
+.facts dt{font-size:17px; font-weight:600; color:var(--ink-2)}
+.facts dd{margin:0; font-size:19px; line-height:1.6}
+.block{margin-top:22px; padding-top:18px; border-top:1px solid var(--hair)}
+.block h3{margin:0 0 12px; font-size:19px; font-weight:700; letter-spacing:.01em}
+.checklist, .list, .steps{margin:0; padding:0; list-style:none; display:grid; gap:12px; font-size:19px; line-height:1.6}
+.checklist li{display:grid; grid-template-columns:auto 1fr; gap:10px; align-items:start}
+.ico-check{width:22px; height:22px; color:var(--teal); margin-top:4px; flex:none}
+.list li{padding-inline-start:18px; position:relative}
+.list li::before{content:""; position:absolute; inset-inline-start:2px; top:12px; width:7px; height:7px; border-radius:50%; background:var(--teal-mid)}
+.steps{counter-reset:step; gap:14px}
+.steps li{counter-increment:step; display:grid; grid-template-columns:auto 1fr; gap:12px; align-items:start}
+.steps li::before{content:counter(step); width:30px; height:30px; border-radius:50%; background:var(--teal-soft); color:var(--teal);
+  font-size:17px; font-weight:700; display:flex; align-items:center; justify-content:center; font-variant-numeric:tabular-nums}
+.fees{margin:0; display:grid; gap:10px}
+.fee-single{margin:0; font-size:19px; line-height:1.55; color:var(--ink)}
+.fee-single.is-num{font-weight:700; font-variant-numeric:tabular-nums}
+.fees > div{display:grid; grid-template-columns:1fr auto; gap:12px; align-items:baseline; padding-bottom:10px; border-bottom:1px dashed var(--hair-2)}
+.fees > div:last-child{border-bottom:0; padding-bottom:0}
+.fees dt{font-size:17px; color:var(--ink-2)}
+.fees dd{margin:0; font-size:19px; font-weight:700; text-align:end; font-variant-numeric:tabular-nums}
+.note{margin:12px 0 0; font-size:17px; line-height:1.6; color:var(--ink-2); background:#faf9f8; border-radius:12px; padding:12px 14px}
+
+/* sources */
+.src-list{list-style:none; margin:0; padding:0; display:grid; gap:10px}
+.src-list a{display:grid; grid-template-columns:1fr auto; align-items:center; gap:4px 12px; min-height:56px;
+  padding:12px 14px; border:1.5px solid var(--hair); border-radius:14px; text-decoration:none; color:var(--ink); font-size:17px; line-height:1.4}
+.src-list a:hover{border-color:var(--teal); background:var(--teal-soft)}
+.src-meta{grid-column:1; font-size:16px; color:var(--ink-3); display:block; margin-top:2px}
+.src-plain{display:grid; grid-template-columns:1fr; min-height:56px; align-content:center; padding:12px 14px;
+  border:1.5px dashed var(--hair-2); border-radius:14px; font-size:17px; color:var(--ink-2)}
+.ico-ext{width:18px; height:18px; color:var(--teal); grid-row:1 / span 2; grid-column:2}
+.checked{margin:12px 0 0; font-size:16px; color:var(--ink-3)}
+
+/* empty */
+.empty{margin:0 0 24px; padding:24px; border:1px solid var(--hair); border-radius:var(--radius); display:grid; gap:12px; justify-items:start}
+.empty p{margin:0}
+.count{margin:0 0 8px; font-size:17px; color:var(--ink-2)}
+.btn{appearance:none; font:inherit; font-size:17px; min-height:48px; padding:10px 18px; border-radius:12px;
+  border:1.5px solid var(--teal); background:var(--teal); color:#fff; cursor:pointer}
+.btn:hover{background:var(--teal-mid)}
+
+/* method */
+.method{margin-top:36px; padding-top:24px; border-top:1px solid var(--hair); display:grid; gap:20px}
+.method img{border-radius:var(--radius); aspect-ratio:3/2; object-fit:cover; width:100%; margin:0}
+.method p{margin:0 0 12px; font-size:19px; line-height:1.6}
+.method .fine{font-size:17px; color:var(--ink-2)}
+
+figure{margin:0}
+footer{margin-top:36px; padding:24px 0 8px; border-top:1px solid var(--hair); font-size:17px; line-height:1.6; color:var(--ink-2)}
+footer p{margin:0 0 10px}
+footer a{color:var(--ink-2)}
+.foot-links{display:flex; flex-wrap:wrap; gap:6px 18px; margin:0; padding:0; list-style:none}
+.foot-links a{display:inline-flex; align-items:center; min-height:44px}
+.fine{font-size:16px; color:var(--ink-3)}
+
+@media (min-width:760px){
+  .page{padding:28px 32px 88px}
+  .hero{grid-template-columns:1.15fr .85fr; align-items:start; gap:40px}
+  .hero-media{margin-top:6px}
+  .card{padding:30px 32px}
+  .facts{grid-template-columns:1fr 1fr; gap:24px}
+  .method{grid-template-columns:.9fr 1.1fr; align-items:center; gap:36px}
+  .method h2{font-size:30px}
+}
+@media (min-width:1000px){
+  .layout{grid-template-columns:300px minmax(0,1fr); gap:48px; align-items:start}
+  .contents{position:sticky; top:76px}
+  .toc a{grid-template-columns:auto 1fr; grid-template-areas:"n t" "n g"}
+  .toc-num{grid-area:n}
+  .toc-title{grid-area:t}
+  .toc .tag{grid-area:g; justify-self:start; margin-top:2px}
+  .count{font-size:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none !important; animation:none !important}
+}
+
 </style>
 </head>
 <body>
-<main class="page">
-  <h1>ورقك</h1>
-  <p class="intro">اكتب اسم الورقة اللي محتاجها، وتلاقي المستندات المطلوبة والرسوم والخطوات، وكل معلومة جنبها مصدرها الرسمي وتاريخ فحصها.</p>
+<a class="skip" href="#list">تخطَّ إلى الأوراق</a>
+<header class="bar">
+  <div class="bar-in">
+    <a class="brand" href="#top">ورق<span>ك</span></a>
+    <nav class="bar-nav" aria-label="تنقل سريع">
+      <a href="#contents">المحتويات</a>
+      <a href="#method">إزاي بنتأكد</a>
+    </nav>
+  </div>
+</header>
 
-  <div class="search">
-    <label for="q">دوّر على ورقة</label>
-    <input id="q" type="text" placeholder="شهادة ميلاد، جواز سفر…" autocomplete="off" dir="rtl">
-    <div class="chips" id="chips">
-      <button type="button" class="chip" data-q="جواز سفر">جواز سفر</button>
-      <button type="button" class="chip" data-q="بطاقة">بطاقة</button>
-      <button type="button" class="chip" data-q="فيش">فيش</button>
-      <button type="button" class="chip" data-q="رخصة">رخصة</button>
-      <button type="button" class="chip" data-q="سجل تجاري">سجل تجاري</button>
-      <button type="button" class="chip" data-q="توكيل">توكيل</button>
-      <button type="button" class="chip" data-q="" id="clear" hidden>امسح البحث</button>
+<main class="page" id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="kicker">دليل الأوراق الحكومية</p>
+      <h1>كل ورقة حكومية: مستنداتها ورسومها وخطواتها، بمصدرها</h1>
+      <p class="intro">اكتب اسم الورقة اللي محتاجها، وتلاقي المستندات المطلوبة والرسوم والخطوات، وكل معلومة جنبها مصدرها الرسمي وتاريخ فحصها.</p>
+      <p class="trust">دليل مستقل، مش جهة إصدار: مفيش تقديم طلبات ولا دفع فلوس هنا، والكلمة الأخيرة دايمًا للصفحة الرسمية.</p>
+      <div class="search">
+        <label for="q">دوّر على ورقة</label>
+        <div class="search-box">
+          <svg class="search-ico" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <input id="q" type="search" placeholder="شهادة ميلاد، جواز سفر…" autocomplete="off" dir="rtl" aria-describedby="count">
+        </div>
+        <div class="chips" id="chips">
+          <button type="button" class="chip" data-q="جواز سفر">جواز سفر</button>
+          <button type="button" class="chip" data-q="بطاقة">بطاقة</button>
+          <button type="button" class="chip" data-q="فيش">فيش</button>
+          <button type="button" class="chip" data-q="رخصة">رخصة</button>
+          <button type="button" class="chip" data-q="سجل تجاري">سجل تجاري</button>
+          <button type="button" class="chip" data-q="توكيل">توكيل</button>
+          <button type="button" class="chip" data-q="" id="clear" hidden>امسح البحث</button>
+        </div>
+      </div>
     </div>
-  </div>
+    <figure class="hero-media">
+      <img src="assets/hero-papers-1200.jpg" srcset="assets/hero-papers-640.jpg 640w, assets/hero-papers-1200.jpg 1200w"
+           sizes="(min-width: 760px) 40vw, 92vw" width="1200" height="800" alt="إيدين بتبادلا أوراقًا مطبوعة على مكتب خشبي">
+      <figcaption>صورة توضيحية · Pexels</figcaption>
+    </figure>
+  </section>
 
-  <div class="note">
-    <h4>ليه مفيش رسم في بعض الأوراق</h4>
-    <p>لما الجهة الرسمية ما تنشرش الرسم، بنكتب إنه غير منشور وبنحطّ لينك صفحتها. مش بنخمّن رقم، لأن الرقم الغلط بيخليك تحسب على أساسه.</p>
-  </div>
+  <section class="stats" aria-label="أرقام الصفحة">
+    <div><span class="stat-n">10</span><span class="stat-l">ورقة حكومية</span></div>
+    <div><span class="stat-n">23</span><span class="stat-l">مصدر رسمي</span></div>
+    <div><span class="stat-n">22 ديسمبر</span><span class="stat-l">آخر فحص</span></div>
+  </section>
 
-  <p class="count" id="count" role="status" aria-live="polite"></p>
-  <div id="list"><article class="card" style="animation-delay:0ms">
+  <div class="layout">
+    <section class="contents" id="contents" aria-labelledby="contents-h">
+      <h2 id="contents-h">المحتويات</h2>
+      <ol class="toc">
+      <li><a href="#p-national-id"><span class="toc-num" aria-hidden="true">01</span><span class="toc-title">بطاقة الرقم القومي</span><span class="tag tag-part">أونلاين جزئيًا</span></a></li>
+      <li><a href="#p-birth-certificate"><span class="toc-num" aria-hidden="true">02</span><span class="toc-title">شهادة ميلاد مميكنة</span><span class="tag tag-part">أونلاين جزئيًا</span></a></li>
+      <li><a href="#p-death-certificate"><span class="toc-num" aria-hidden="true">03</span><span class="toc-title">شهادة وفاة مميكنة</span><span class="tag tag-part">أونلاين جزئيًا</span></a></li>
+      <li><a href="#p-passport"><span class="toc-num" aria-hidden="true">04</span><span class="toc-title">جواز سفر مصري</span><span class="tag tag-no">حضوري</span></a></li>
+      <li><a href="#p-criminal-record"><span class="toc-num" aria-hidden="true">05</span><span class="toc-title">فيش وتشبيه</span><span class="tag tag-ok">أونلاين</span></a></li>
+      <li><a href="#p-driving-license"><span class="toc-num" aria-hidden="true">06</span><span class="toc-title">رخصة قيادة خاصة</span><span class="tag tag-no">حضوري</span></a></li>
+      <li><a href="#p-tax-card"><span class="toc-num" aria-hidden="true">07</span><span class="toc-title">بطاقة ضريبية</span><span class="tag tag-ok">أونلاين</span></a></li>
+      <li><a href="#p-commercial-register"><span class="toc-num" aria-hidden="true">08</span><span class="toc-title">سجل تجاري</span><span class="tag tag-part">أونلاين جزئيًا</span></a></li>
+      <li><a href="#p-power-of-attorney"><span class="toc-num" aria-hidden="true">09</span><span class="toc-title">توكيل رسمي عام</span><span class="tag tag-no">حضوري</span></a></li>
+      <li><a href="#p-family-record"><span class="toc-num" aria-hidden="true">10</span><span class="toc-title">قيد عائلي أو فردي مميكن</span><span class="tag tag-part">أونلاين جزئيًا</span></a></li>
+      </ol>
+    </section>
+
+    <div>
+      <p class="count" id="count" role="status" aria-live="polite"></p>
+      <div id="list">
+<article class="card" id="p-national-id">
   <header class="card-head">
-    <span class="num" aria-hidden="true">1</span>
+    <span class="num" aria-hidden="true">01</span>
     <h2>بطاقة الرقم القومي</h2>
-    <dl class="meta">
-      <div><dt>فين</dt><dd>مكتب السجل المدني التابع لمحل سكنك. أول مرة لازم تحضر بنفسك عشان التصوير.</dd></div>
-      <div><dt>أونلاين؟</dt><dd>جزئيًا. التجديد وبدل الفاقد أونلاين بشروط، وأول مرة لأ.</dd></div>
-    </dl>
+    <p class="tags"><span class="tag tag-part">أونلاين جزئيًا</span></p>
   </header>
+  <dl class="facts">
+    <div><dt>فين</dt><dd>مكتب السجل المدني التابع لمحل سكنك. أول مرة لازم تحضر بنفسك عشان التصوير.</dd></div>
+    <div><dt>أونلاين؟</dt><dd>جزئيًا. التجديد وبدل الفاقد أونلاين بشروط، وأول مرة لأ.</dd></div>
+  </dl>
   <section class="block">
     <h3>المستندات المطلوبة</h3>
-    <ul class="list"><li>نموذج طلب البطاقة، بتشتريه من المكتب.</li><li>مستند إثبات الإقامة: بطاقة الأب أو الأم.</li><li>حضور أحد الأقارب حتى الدرجة الرابعة ببطاقته كضامن للشخصية.</li><li>في بدل الفاقد أو التالف: البطاقة التالفة، أو محضر إثبات الفقد.</li></ul>
-    <p class="source"><span>المصدر: </span><a href="http://www.dakahliya.gov.eg/SitePages/servPoliceDetails.aspx?ID=1" target="_blank" rel="noopener">محافظة الدقهلية — البطاقة</a><span class="dot"> · </span><a href="http://www.dakahliya.gov.eg/SitePages/servPoliceDetails.aspx?ID=2" target="_blank" rel="noopener">محافظة الدقهلية — بدل فاقد</a><span class="dot"> · </span><a href="https://www.khadamatmisr.gov.eg/node/61" target="_blank" rel="noopener">مركز خدمات مصر: تجديد بطاقة الرقم القومي</a><span class="dot"> · </span><a href="https://www.khadamatmisr.gov.eg/node/62" target="_blank" rel="noopener">مركز خدمات مصر: بدل فاقد رقم قومي</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <ul class="checklist">
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>نموذج طلب البطاقة، بتشتريه من المكتب.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>مستند إثبات الإقامة: بطاقة الأب أو الأم.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>حضور أحد الأقارب حتى الدرجة الرابعة ببطاقته كضامن للشخصية.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>في بدل الفاقد أو التالف: البطاقة التالفة، أو محضر إثبات الفقد.</span></li>
+    </ul>
   </section>
   <section class="block">
     <h3>الرسوم</h3>
-    <p class="lead">الموقع الرسمي مش بينشر الرسم</p>
-    <p class="note-text">صفحات المحافظات بتذكر أرقام قديمة من غير تاريخ، فمش بنكتبها. الرسم بيتحدد في السجل المدني حسب نوع الاستمارة، واسأل على الرسم النهائي قبل ما تدفع.</p>
-    <p class="source"><span>المصدر: </span><a href="https://cso.moi.gov.eg/questions" target="_blank" rel="noopener">الأحوال المدنية — أسئلة شائعة</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <p class="fee-single">الموقع الرسمي مش بينشر الرسم</p>
+    <p class="note">صفحات المحافظات بتذكر أرقام قديمة من غير تاريخ، فمش بنكتبها. الرسم بيتحدد في السجل المدني حسب نوع الاستمارة، واسأل على الرسم النهائي قبل ما تدفع.</p>
   </section>
   <section class="block">
     <h3>الخطوات بالترتيب</h3>
-    <ol class="steps"><li>تشتري النموذج، تملأ البيانات، وتعتمده من جهة الدراسة أو العمل.</li><li>تقدّم الطلب للموظف المختص.</li><li>تتصور في مكتب السجل.</li><li>تستلم البطاقة بعد 15 يومًا من التقديم في المكتب.</li></ol>
-    <p class="note-text">الطلبات اللي بتتعمل من موقع القطاع بتتسلّم في 48 ساعة داخل القاهرة الكبرى و72 ساعة للمحافظات.</p>
-    <p class="source"><span>المصدر: </span><a href="http://www.dakahliya.gov.eg/SitePages/servPoliceDetails.aspx?ID=1" target="_blank" rel="noopener">محافظة الدقهلية — البطاقة</a><span class="dot"> · </span><a href="https://cso.moi.gov.eg/questions" target="_blank" rel="noopener">الأحوال المدنية — أسئلة شائعة</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <ol class="steps">
+      <li>تشتري النموذج، تملأ البيانات، وتعتمده من جهة الدراسة أو العمل.</li>
+      <li>تقدّم الطلب للموظف المختص.</li>
+      <li>تتصور في مكتب السجل.</li>
+      <li>تستلم البطاقة بعد 15 يومًا من التقديم في المكتب.</li>
+    </ol>
+    <p class="note">الطلبات اللي بتتعمل من موقع القطاع بتتسلّم في 48 ساعة داخل القاهرة الكبرى و72 ساعة للمحافظات.</p>
   </section>
   <section class="block">
-    <h3>ملاحظات</h3>
-    <div class="note"><h4>قبل ما تروح</h4><ul class="list"><li>مدة صلاحية البطاقة 7 سنوات من تاريخ الاستخراج، والتجديد خلال 3 شهور من انتهاء المدة.</li><li>أول مرة مينفعش أونلاين: شرط التصوير في السجل المدني التابع لمحل السكن.</li><li>بعد مرور 7 سنوات على إصدار البطاقة، بدل الفاقد أو التالف مش أونلاين لمن هم تحت 60 سنة.</li><li>المصري المقيم بره مصر ما يقدرش يستخرج البطاقة من خلال الإنترنت.</li></ul></div>
-    <p class="source"><span>المصدر: </span><a href="https://cso.moi.gov.eg/questions" target="_blank" rel="noopener">الأحوال المدنية — أسئلة شائعة</a><span class="dot"> · </span><a href="https://cso.moi.gov.eg/about" target="_blank" rel="noopener">الأحوال المدنية — دليل الخدمات</a><span class="dot"> · </span><a href="https://www.khadamatmisr.gov.eg/node/61" target="_blank" rel="noopener">مركز خدمات مصر: تجديد بطاقة الرقم القومي</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <h3>ملاحظات قبل ما تروح</h3>
+    <ul class="list">
+      <li>مدة صلاحية البطاقة 7 سنوات من تاريخ الاستخراج، والتجديد خلال 3 شهور من انتهاء المدة.</li>
+      <li>أول مرة مينفعش أونلاين: شرط التصوير في السجل المدني التابع لمحل السكن.</li>
+      <li>بعد مرور 7 سنوات على إصدار البطاقة، بدل الفاقد أو التالف مش أونلاين لمن هم تحت 60 سنة.</li>
+      <li>المصري المقيم بره مصر ما يقدرش يستخرج البطاقة من خلال الإنترنت.</li>
+    </ul>
+  </section>
+  <section class="block sources">
+    <h3>المصادر الرسمية</h3>
+    <ul class="src-list">
+      <li><a href="http://www.dakahliya.gov.eg/SitePages/servPoliceDetails.aspx?ID=1" target="_blank" rel="noopener">محافظة الدقهلية — البطاقة<svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="src-meta">المستندات · الخطوات</span></a></li>
+      <li><a href="http://www.dakahliya.gov.eg/SitePages/servPoliceDetails.aspx?ID=2" target="_blank" rel="noopener">محافظة الدقهلية — بدل فاقد<svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="src-meta">المستندات</span></a></li>
+      <li><a href="https://www.khadamatmisr.gov.eg/node/61" target="_blank" rel="noopener">مركز خدمات مصر: تجديد بطاقة الرقم القومي<svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="src-meta">المستندات · الملاحظات</span></a></li>
+      <li><a href="https://www.khadamatmisr.gov.eg/node/62" target="_blank" rel="noopener">مركز خدمات مصر: بدل فاقد رقم قومي<svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="src-meta">المستندات</span></a></li>
+      <li><a href="https://cso.moi.gov.eg/questions" target="_blank" rel="noopener">الأحوال المدنية — أسئلة شائعة<svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="src-meta">الرسوم · الخطوات · الملاحظات</span></a></li>
+      <li><a href="https://cso.moi.gov.eg/about" target="_blank" rel="noopener">الأحوال المدنية — دليل الخدمات<svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="src-meta">الملاحظات</span></a></li>
+    </ul>
+    <p class="checked">اتفحصت في 22 ديسمبر 2026</p>
   </section>
 </article>
-<article class="card" style="animation-delay:45ms">
+<article class="card" id="p-birth-certificate">
   <header class="card-head">
-    <span class="num" aria-hidden="true">2</span>
+    <span class="num" aria-hidden="true">02</span>
     <h2>شهادة ميلاد مميكنة</h2>
-    <dl class="meta">
-      <div><dt>فين</dt><dd>السجل المدني أو قطاع الأحوال المدنية، أو مركز خدمات مصر. ولو بره مصر، السفارة المصرية.</dd></div>
-      <div><dt>أونلاين؟</dt><dd>صورة القيد المميكن متاحة من موقع القطاع بحساب، والأسهل إنك تحضر.</dd></div>
-    </dl>
+    <p class="tags"><span class="tag tag-part">أونلاين جزئيًا</span></p>
   </header>
+  <dl class="facts">
+    <div><dt>فين</dt><dd>السجل المدني أو قطاع الأحوال المدنية، أو مركز خدمات مصر. ولو بره مصر، السفارة المصرية.</dd></div>
+    <div><dt>أونلاين؟</dt><dd>صورة القيد المميكن متاحة من موقع القطاع بحساب، والأسهل إنك تحضر.</dd></div>
+  </dl>
   <section class="block">
     <h3>المستندات المطلوبة</h3>
-    <ul class="list"><li>نموذج 40، بتشتريه وتملأه.</li><li>إثبات شخصية مقدم الطلب.</li><li>صورة ضوئية من شهادة الميلاد إن وجدت.</li><li>في مركز خدمات مصر: بطاقة المواطن.</li></ul>
-    <p class="source"><span>المصدر: </span><a href="http://www.dakahliya.gov.eg/SitePages/servPoliceDetails.aspx?ID=10" target="_blank" rel="noopener">محافظة الدقهلية — شهادة الميلاد</a><span class="dot"> · </span><a href="https://www.khadamatmisr.gov.eg/node/29" target="_blank" rel="noopener">مركز خدمات مصر: شهادة ميلاد مميكنة مطبوعة مسبقًا</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <ul class="checklist">
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>نموذج 40، بتشتريه وتملأه.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>إثبات شخصية مقدم الطلب.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>صورة ضوئية من شهادة الميلاد إن وجدت.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>في مركز خدمات مصر: بطاقة المواطن.</span></li>
+    </ul>
   </section>
   <section class="block">
     <h3>الرسوم</h3>
-    <p class="lead">الموقع الرسمي مش بينشر الرسم</p>
-    <p class="note-text">الرسم بيتحدد في السجل المدني حسب نوع الشهادة، ومفيش رقم رسمي منشور نقدر ننقله.</p>
-    <p class="source"><span>المصدر: </span><a href="https://cso.moi.gov.eg/questions" target="_blank" rel="noopener">الأحوال المدنية — أسئلة شائعة</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <p class="fee-single">الموقع الرسمي مش بينشر الرسم</p>
+    <p class="note">الرسم بيتحدد في السجل المدني حسب نوع الشهادة، ومفيش رقم رسمي منشور نقدر ننقله.</p>
   </section>
   <section class="block">
     <h3>الخطوات بالترتيب</h3>
-    <ol class="steps"><li>تشتري النموذج 40 وتملأ البيانات.</li><li>تقدّمه للموظف المختص.</li><li>تستلم الشهادة في نفس اليوم.</li></ol>
-    
-    <p class="source"><span>المصدر: </span><a href="http://www.dakahliya.gov.eg/SitePages/servPoliceDetails.aspx?ID=10" target="_blank" rel="noopener">محافظة الدقهلية — شهادة الميلاد</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <ol class="steps">
+      <li>تشتري النموذج 40 وتملأ البيانات.</li>
+      <li>تقدّمه للموظف المختص.</li>
+      <li>تستلم الشهادة في نفس اليوم.</li>
+    </ol>
   </section>
   <section class="block">
-    <h3>ملاحظات</h3>
-    <div class="note"><h4>قبل ما تروح</h4><ul class="list"><li>اللي يحق له يطلبها: صاحب القيد، أو أحد أصحاب الشأن حتى الدرجة الثالثة، أو من يحمل توكيلًا خاصًا بالتعامل مع الأحوال المدنية.</li><li>ممكن تُستخرج لمن ليس لديه بطاقة رقم قومي، بشرط أن تكون شهادة الميلاد المميكنة استُخرجت قبل ذلك.</li><li>من بره مصر: السفارة المصرية بتتلقى الطلب وتبعته للقطاع، والشهادة ترجع لها عن طريق وزارة الخارجية.</li></ul></div>
-    <p class="source"><span>المصدر: </span><a href="http://www.dakahliya.gov.eg/SitePages/servPoliceDetails.aspx?ID=10" target="_blank" rel="noopener">محافظة الدقهلية — شهادة الميلاد</a><span class="dot"> · </span><a href="https://cso.moi.gov.eg/questions" target="_blank" rel="noopener">الأحوال المدنية — أسئلة شائعة</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <h3>ملاحظات قبل ما تروح</h3>
+    <ul class="list">
+      <li>اللي يحق له يطلبها: صاحب القيد، أو أحد أصحاب الشأن حتى الدرجة الثالثة، أو من يحمل توكيلًا خاصًا بالتعامل مع الأحوال المدنية.</li>
+      <li>ممكن تُستخرج لمن ليس لديه بطاقة رقم قومي، بشرط أن تكون شهادة الميلاد المميكنة استُخرجت قبل ذلك.</li>
+      <li>من بره مصر: السفارة المصرية بتتلقى الطلب وتبعته للقطاع، والشهادة ترجع لها عن طريق وزارة الخارجية.</li>
+    </ul>
+  </section>
+  <section class="block sources">
+    <h3>المصادر الرسمية</h3>
+    <ul class="src-list">
+      <li><a href="http://www.dakahliya.gov.eg/SitePages/servPoliceDetails.aspx?ID=10" target="_blank" rel="noopener">محافظة الدقهلية — شهادة الميلاد<svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="src-meta">المستندات · الخطوات · الملاحظات</span></a></li>
+      <li><a href="https://www.khadamatmisr.gov.eg/node/29" target="_blank" rel="noopener">مركز خدمات مصر: شهادة ميلاد مميكنة مطبوعة مسبقًا<svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="src-meta">المستندات</span></a></li>
+      <li><a href="https://cso.moi.gov.eg/questions" target="_blank" rel="noopener">الأحوال المدنية — أسئلة شائعة<svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="src-meta">الرسوم · الملاحظات</span></a></li>
+    </ul>
+    <p class="checked">اتفحصت في 22 ديسمبر 2026</p>
   </section>
 </article>
-<article class="card" style="animation-delay:90ms">
+<article class="card" id="p-death-certificate">
   <header class="card-head">
-    <span class="num" aria-hidden="true">3</span>
+    <span class="num" aria-hidden="true">03</span>
     <h2>شهادة وفاة مميكنة</h2>
-    <dl class="meta">
-      <div><dt>فين</dt><dd>السجل المدني أو قطاع الأحوال المدنية، أو مركز خدمات مصر.</dd></div>
-      <div><dt>أونلاين؟</dt><dd>صورة قيد الوفاة المميكنة متاحة من موقع القطاع بحساب.</dd></div>
-    </dl>
+    <p class="tags"><span class="tag tag-part">أونلاين جزئيًا</span></p>
   </header>
+  <dl class="facts">
+    <div><dt>فين</dt><dd>السجل المدني أو قطاع الأحوال المدنية، أو مركز خدمات مصر.</dd></div>
+    <div><dt>أونلاين؟</dt><dd>صورة قيد الوفاة المميكنة متاحة من موقع القطاع بحساب.</dd></div>
+  </dl>
   <section class="block">
     <h3>المستندات المطلوبة</h3>
-    <ul class="list"><li>بطاقة المواطن.</li></ul>
-    <p class="source"><span>المصدر: </span><a href="https://www.khadamatmisr.gov.eg/node/8" target="_blank" rel="noopener">مركز خدمات مصر: إصدار شهادة وفاة مميكنة</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <ul class="checklist">
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>بطاقة المواطن.</span></li>
+    </ul>
   </section>
   <section class="block">
     <h3>الرسوم</h3>
-    <p class="lead">الموقع الرسمي مش بينشر الرسم</p>
-    <p class="note-text">مفيش رقم رسمي منشور لشهادة الوفاة، والرسم بيتحدد في السجل المدني.</p>
-    <p class="source"><span>المصدر: </span><a href="https://cso.moi.gov.eg/questions" target="_blank" rel="noopener">الأحوال المدنية — أسئلة شائعة</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <p class="fee-single">الموقع الرسمي مش بينشر الرسم</p>
+    <p class="note">مفيش رقم رسمي منشور لشهادة الوفاة، والرسم بيتحدد في السجل المدني.</p>
   </section>
   <section class="block">
     <h3>الخطوات بالترتيب</h3>
-    <ol class="steps"><li>تقدّم ببطاقة المواطن في السجل المدني أو مركز خدمات مصر.</li><li>القطاع بيصدر شهادة الوفاة المميكنة، وكذلك نسخة باللغات الأجنبية لو محتاجها.</li></ol>
-    <p class="note-text">الجهة الرسمية مش ناشرة خطوات مرتبة بالتفصيل لشهادة الوفاة؛ اللي منشور هو المستند والقناة.</p>
-    <p class="source"><span>المصدر: </span><a href="https://cso.moi.gov.eg/about" target="_blank" rel="noopener">الأحوال المدنية — دليل الخدمات</a><span class="dot"> · </span><a href="https://www.khadamatmisr.gov.eg/node/8" target="_blank" rel="noopener">مركز خدمات مصر: إصدار شهادة وفاة مميكنة</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <ol class="steps">
+      <li>تقدّم ببطاقة المواطن في السجل المدني أو مركز خدمات مصر.</li>
+      <li>القطاع بيصدر شهادة الوفاة المميكنة، وكذلك نسخة باللغات الأجنبية لو محتاجها.</li>
+    </ol>
+    <p class="note">الجهة الرسمية مش ناشرة خطوات مرتبة بالتفصيل لشهادة الوفاة؛ اللي منشور هو المستند والقناة.</p>
   </section>
   <section class="block">
-    <h3>ملاحظات</h3>
-    <div class="note"><h4>قبل ما تروح</h4><ul class="list"><li>القطاع بيصدر كمان شهادة الوفاة باللغات الأجنبية.</li><li>في حالة ساقط قيد الوفاة، القطاع بيفحص الطلب ويتابع استيفاء الأوراق لحين البت فيه.</li></ul></div>
-    <p class="source"><span>المصدر: </span><a href="https://cso.moi.gov.eg/about" target="_blank" rel="noopener">الأحوال المدنية — دليل الخدمات</a><span class="dot"> · </span><a href="https://cso.moi.gov.eg/questions" target="_blank" rel="noopener">الأحوال المدنية — أسئلة شائعة</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <h3>ملاحظات قبل ما تروح</h3>
+    <ul class="list">
+      <li>القطاع بيصدر كمان شهادة الوفاة باللغات الأجنبية.</li>
+      <li>في حالة ساقط قيد الوفاة، القطاع بيفحص الطلب ويتابع استيفاء الأوراق لحين البت فيه.</li>
+    </ul>
+  </section>
+  <section class="block sources">
+    <h3>المصادر الرسمية</h3>
+    <ul class="src-list">
+      <li><a href="https://www.khadamatmisr.gov.eg/node/8" target="_blank" rel="noopener">مركز خدمات مصر: إصدار شهادة وفاة مميكنة<svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="src-meta">المستندات · الخطوات</span></a></li>
+      <li><a href="https://cso.moi.gov.eg/questions" target="_blank" rel="noopener">الأحوال المدنية — أسئلة شائعة<svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="src-meta">الرسوم · الملاحظات</span></a></li>
+      <li><a href="https://cso.moi.gov.eg/about" target="_blank" rel="noopener">الأحوال المدنية — دليل الخدمات<svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="src-meta">الخطوات · الملاحظات</span></a></li>
+    </ul>
+    <p class="checked">اتفحصت في 22 ديسمبر 2026</p>
   </section>
 </article>
-<article class="card" style="animation-delay:135ms">
+<article class="card" id="p-passport">
   <header class="card-head">
-    <span class="num" aria-hidden="true">4</span>
+    <span class="num" aria-hidden="true">04</span>
     <h2>جواز سفر مصري</h2>
-    <dl class="meta">
-      <div><dt>فين</dt><dd>الإدارة العامة للجوازات والهجرة والجنسية أو الفرع التابع لمحل إقامتك. مندوبيات الجوازات في المراكز التجارية والوحدات المتنقلة بتقدّم الخدمة المميزة من غير التقيد بمحل الإقامة.</dd></div>
-      <div><dt>أونلاين؟</dt><dd>لأ. النموذج بيتملأ بمعرفة صاحب الشأن، والتقديم حضوري.</dd></div>
-    </dl>
+    <p class="tags"><span class="tag tag-no">حضوري</span></p>
   </header>
+  <dl class="facts">
+    <div><dt>فين</dt><dd>الإدارة العامة للجوازات والهجرة والجنسية أو الفرع التابع لمحل إقامتك. مندوبيات الجوازات في المراكز التجارية والوحدات المتنقلة بتقدّم الخدمة المميزة من غير التقيد بمحل الإقامة.</dd></div>
+    <div><dt>أونلاين؟</dt><dd>لأ. النموذج بيتملأ بمعرفة صاحب الشأن، والتقديم حضوري.</dd></div>
+  </dl>
   <section class="block">
     <h3>المستندات المطلوبة</h3>
-    <ul class="list"><li>بطاقة الرقم القومي لمن أتم 15 سنة، بشرط تكون سارية والبيانات المثبتة عليها محدّثة.</li><li>شهادة الميلاد المميكنة (الرقم القومي) لمن هم أقل من 15 سنة.</li><li>شهادة القيد الدراسي للطلبة والطالبات عن العام الدراسي الحالي.</li><li>مستند التجنيد للذكور من مواليد 18 مارس 1941، ما عدا من لم يبلغوا 19 سنة.</li><li>عدد 3 صور ملونة بخلفية بيضاء مقاس 4×6 حديثة.</li><li>وثيقة تأمين لرعاية المسافر بالخارج سارية طول مدة سريان الجواز.</li><li>أصل كل مستند وصورة منه للمطابقة، وجواز سفر سابق إن وجد.</li><li>الإناث: مستند إثبات الحالة الاجتماعية إن لم تكن مذكورة في البطاقة.</li></ul>
-    <p class="source"><span>المصدر: </span><a href="https://www.moi.gov.eg/Passports/home/PassportRequiredPapers" target="_blank" rel="noopener">وزارة الداخلية — مستندات الجواز</a><span class="dot"> · </span><a href="https://www.khadamatmisr.gov.eg/node/54" target="_blank" rel="noopener">مركز خدمات مصر: جواز سفر جديد أو تجديد</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <ul class="checklist">
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>بطاقة الرقم القومي لمن أتم 15 سنة، بشرط تكون سارية والبيانات المثبتة عليها محدّثة.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>شهادة الميلاد المميكنة (الرقم القومي) لمن هم أقل من 15 سنة.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>شهادة القيد الدراسي للطلبة والطالبات عن العام الدراسي الحالي.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>مستند التجنيد للذكور من مواليد 18 مارس 1941، ما عدا من لم يبلغوا 19 سنة.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>عدد 3 صور ملونة بخلفية بيضاء مقاس 4×6 حديثة.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>وثيقة تأمين لرعاية المسافر بالخارج سارية طول مدة سريان الجواز.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>أصل كل مستند وصورة منه للمطابقة، وجواز سفر سابق إن وجد.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>الإناث: مستند إثبات الحالة الاجتماعية إن لم تكن مذكورة في البطاقة.</span></li>
+    </ul>
   </section>
   <section class="block">
     <h3>الرسوم</h3>
-    <dl class="facts"><div class="fact"><dt>رسم الجواز المميكن</dt><dd>705 ج.م</dd></div><div class="fact"><dt>بدل فاقد أو تالف</dt><dd>1,155 ج.م</dd></div><div class="fact"><dt>خدمة مميزة: استخراج واستلام نفس يوم التقديم</dt><dd>+500 ج.م</dd></div><div class="fact"><dt>خدمة عاجلة: استخراج واستلام يوم العمل التالي</dt><dd>+100 ج.م</dd></div></dl>
-    <p class="note-text">الخدمة المميزة متاحة بديوان الإدارة ومندوبيات المراكز التجارية والوحدات المتنقلة. الخدمة العاجلة متاحة بديوان الإدارة وأقسام الجوازات مع الالتزام بالاختصاص المكاني.</p>
-    <p class="source"><span>المصدر: </span><a href="https://moi.gov.eg/passports/home/getpassport" target="_blank" rel="noopener">وزارة الداخلية — الجوازات</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <dl class="fees">
+      <div><dt>رسم الجواز المميكن</dt><dd>705 ج.م</dd></div>
+      <div><dt>بدل فاقد أو تالف</dt><dd>1,155 ج.م</dd></div>
+      <div><dt>خدمة مميزة: استخراج واستلام نفس يوم التقديم</dt><dd>+500 ج.م</dd></div>
+      <div><dt>خدمة عاجلة: استخراج واستلام يوم العمل التالي</dt><dd>+100 ج.م</dd></div>
+    </dl>
+    <p class="note">الخدمة المميزة متاحة بديوان الإدارة ومندوبيات المراكز التجارية والوحدات المتنقلة. الخدمة العاجلة متاحة بديوان الإدارة وأقسام الجوازات مع الالتزام بالاختصاص المكاني.</p>
   </section>
   <section class="block">
     <h3>الخطوات بالترتيب</h3>
-    <ol class="steps"><li>تستلم نموذج 29 جوازات مميكن مجانًا من الإدارة العامة أو أحد فروعها.</li><li>تملأ بيانات الصفحة الأولى بنفسك.</li><li>تقدّم النموذج مع المستندات وأصولها وصورها للموظف المختص.</li><li>تسدد الرسم المقرر.</li><li>تستلم الجواز.</li></ol>
-    <p class="note-text">مدة الخدمة العادية مش مذكورة على موقع الوزارة. العاجلة يوم عمل واحد، والمميزة نفس يوم التقديم.</p>
-    <p class="source"><span>المصدر: </span><a href="https://moi.gov.eg/passports/home/getpassport" target="_blank" rel="noopener">وزارة الداخلية — الجوازات</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <ol class="steps">
+      <li>تستلم نموذج 29 جوازات مميكن مجانًا من الإدارة العامة أو أحد فروعها.</li>
+      <li>تملأ بيانات الصفحة الأولى بنفسك.</li>
+      <li>تقدّم النموذج مع المستندات وأصولها وصورها للموظف المختص.</li>
+      <li>تسدد الرسم المقرر.</li>
+      <li>تستلم الجواز.</li>
+    </ol>
+    <p class="note">مدة الخدمة العادية مش مذكورة على موقع الوزارة. العاجلة يوم عمل واحد، والمميزة نفس يوم التقديم.</p>
   </section>
   <section class="block">
-    <h3>ملاحظات</h3>
-    <div class="note"><h4>قبل ما تروح</h4><ul class="list"><li>الجواز شخصي لصاحبه فقط، ومينفعش تضيف عليه الزوجة أو الأبناء.</li><li>مينفعش تعدّل أو تضيف بيانات على الجواز بعد استخراجه.</li><li>مدة الصلاحية 7 سنوات.</li><li>المهنة بتتكتب بالعربي بحد أقصى 32 حرف، وبالإنجليزي 35 حرف، والمسافة بين الكلمات بتتحسب حرف.</li><li>الزوجات الراغبات في تدوين اسم الزوج بالإنجليزية لازم يقرّوا بذلك على استمارة صرف الجواز.</li></ul></div>
-    <p class="source"><span>المصدر: </span><a href="https://moi.gov.eg/passports/home/getpassport" target="_blank" rel="noopener">وزارة الداخلية — الجوازات</a><span class="dot"> · </span><a href="https://www.moi.gov.eg/Passports/home/PassportRequiredPapers" target="_blank" rel="noopener">وزارة الداخلية — مستندات الجواز</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <h3>ملاحظات قبل ما تروح</h3>
+    <ul class="list">
+      <li>الجواز شخصي لصاحبه فقط، ومينفعش تضيف عليه الزوجة أو الأبناء.</li>
+      <li>مينفعش تعدّل أو تضيف بيانات على الجواز بعد استخراجه.</li>
+      <li>مدة الصلاحية 7 سنوات.</li>
+      <li>المهنة بتتكتب بالعربي بحد أقصى 32 حرف، وبالإنجليزي 35 حرف، والمسافة بين الكلمات بتتحسب حرف.</li>
+      <li>الزوجات الراغبات في تدوين اسم الزوج بالإنجليزية لازم يقرّوا بذلك على استمارة صرف الجواز.</li>
+    </ul>
+  </section>
+  <section class="block sources">
+    <h3>المصادر الرسمية</h3>
+    <ul class="src-list">
+      <li><a href="https://www.moi.gov.eg/Passports/home/PassportRequiredPapers" target="_blank" rel="noopener">وزارة الداخلية — مستندات الجواز<svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="src-meta">المستندات · الملاحظات</span></a></li>
+      <li><a href="https://www.khadamatmisr.gov.eg/node/54" target="_blank" rel="noopener">مركز خدمات مصر: جواز سفر جديد أو تجديد<svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="src-meta">المستندات</span></a></li>
+      <li><a href="https://moi.gov.eg/passports/home/getpassport" target="_blank" rel="noopener">وزارة الداخلية — الجوازات<svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="src-meta">الرسوم · الخطوات · الملاحظات</span></a></li>
+    </ul>
+    <p class="checked">اتفحصت في 22 ديسمبر 2026</p>
   </section>
 </article>
-<article class="card" style="animation-delay:180ms">
+<article class="card" id="p-criminal-record">
   <header class="card-head">
-    <span class="num" aria-hidden="true">5</span>
+    <span class="num" aria-hidden="true">05</span>
     <h2>فيش وتشبيه</h2>
-    <dl class="meta">
-      <div><dt>فين</dt><dd>220 موقع إصدار مميكن في مراكز وأقسام الشرطة على مستوى الجمهورية، من غير التقيد بمحل السكن.</dd></div>
-      <div><dt>أونلاين؟</dt><dd>نعم، لمن سبق تسجيل بصماتهم في القاعدة، والتسليم لمحل الإقامة عن طريق هيئة البريد المصري.</dd></div>
-    </dl>
+    <p class="tags"><span class="tag tag-ok">أونلاين</span></p>
   </header>
+  <dl class="facts">
+    <div><dt>فين</dt><dd>220 موقع إصدار مميكن في مراكز وأقسام الشرطة على مستوى الجمهورية، من غير التقيد بمحل السكن.</dd></div>
+    <div><dt>أونلاين؟</dt><dd>نعم، لمن سبق تسجيل بصماتهم في القاعدة، والتسليم لمحل الإقامة عن طريق هيئة البريد المصري.</dd></div>
+  </dl>
   <section class="block">
     <h3>المستندات المطلوبة</h3>
-    <ul class="list"><li>بطاقة الرقم القومي لمن بلغ 16 عامًا، أو جواز سفر سارٍ.</li><li>شهادة ميلاد لمن هم دون 16 عامًا.</li><li>صورة فوتوغرافية مقاس 4×6 لراغبي استخراج الصحيفة الورقية.</li><li>بطاقة إقامة للأجانب المقيمين داخل البلاد.</li></ul>
-    <p class="source"><span>المصدر: </span><a href="https://www.moi.gov.eg/PublicSecurity/Home/Department1" target="_blank" rel="noopener">وزارة الداخلية — الأمن العام</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <ul class="checklist">
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>بطاقة الرقم القومي لمن بلغ 16 عامًا، أو جواز سفر سارٍ.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>شهادة ميلاد لمن هم دون 16 عامًا.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>صورة فوتوغرافية مقاس 4×6 لراغبي استخراج الصحيفة الورقية.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>بطاقة إقامة للأجانب المقيمين داخل البلاد.</span></li>
+    </ul>
   </section>
   <section class="block">
     <h3>الرسوم</h3>
-    <dl class="facts"><div class="fact"><dt>مميكنة (بالماسح الضوئي)</dt><dd>42 ج.م + 5 ج.م طابع الشهيد</dd></div><div class="fact"><dt>ورقية عاجلة (حمراء)</dt><dd>27 ج.م + 5 ج.م طابع الشهيد</dd></div><div class="fact"><dt>ورقية عادية (خضراء)</dt><dd>23 ج.م + 5 ج.م طابع الشهيد</dd></div><div class="fact"><dt>مميكنة من خلال الإنترنت</dt><dd>84 ج.م شاملة التوصيل بالبريد + 5 ج.م طابع الشهيد</dd></div></dl>
-    <p class="note-text">الأسعار دي منشورة على صفحة الوزارة نفسها، وهي المرجع.</p>
-    <p class="source"><span>المصدر: </span><a href="https://www.moi.gov.eg/PublicSecurity/Home/Department1" target="_blank" rel="noopener">وزارة الداخلية — الأمن العام</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <dl class="fees">
+      <div><dt>مميكنة (بالماسح الضوئي)</dt><dd>42 ج.م + 5 ج.م طابع الشهيد</dd></div>
+      <div><dt>ورقية عاجلة (حمراء)</dt><dd>27 ج.م + 5 ج.م طابع الشهيد</dd></div>
+      <div><dt>ورقية عادية (خضراء)</dt><dd>23 ج.م + 5 ج.م طابع الشهيد</dd></div>
+      <div><dt>مميكنة من خلال الإنترنت</dt><dd>84 ج.م شاملة التوصيل بالبريد + 5 ج.م طابع الشهيد</dd></div>
+    </dl>
+    <p class="note">الأسعار دي منشورة على صفحة الوزارة نفسها، وهي المرجع.</p>
   </section>
   <section class="block">
     <h3>الخطوات بالترتيب</h3>
-    <ol class="steps"><li>تروح أقرب موقع إصدار مميكن ببطاقتك، من غير التقيد بمحل السكن.</li><li>بتتاخد البصمات بالجهاز، وبتتصور بكاميرا متصلة بوحدة الإصدار.</li><li>الصحيفة بتتسلّم خلال 24 ساعة.</li></ol>
-    <p class="note-text">لو بتطلبها أونلاين، لازم تكون بصماتك متسجلة قبل كده.</p>
-    <p class="source"><span>المصدر: </span><a href="https://www.moi.gov.eg/PublicSecurity/Home/Department1" target="_blank" rel="noopener">وزارة الداخلية — الأمن العام</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <ol class="steps">
+      <li>تروح أقرب موقع إصدار مميكن ببطاقتك، من غير التقيد بمحل السكن.</li>
+      <li>بتتاخد البصمات بالجهاز، وبتتصور بكاميرا متصلة بوحدة الإصدار.</li>
+      <li>الصحيفة بتتسلّم خلال 24 ساعة.</li>
+    </ol>
+    <p class="note">لو بتطلبها أونلاين، لازم تكون بصماتك متسجلة قبل كده.</p>
   </section>
   <section class="block">
-    <h3>ملاحظات</h3>
-    <div class="note"><h4>قبل ما تروح</h4><ul class="list"><li>الصحيفة الورقية بتتاخد من مراكز وأقسام الشرطة بمديريات الأمن.</li><li>لو بصماتك مسجلة، الطلب أونلاين وبيوصل بالبريد لمحل الإقامة.</li></ul></div>
-    <p class="source"><span>المصدر: </span><a href="https://www.moi.gov.eg/PublicSecurity/Home/Department1" target="_blank" rel="noopener">وزارة الداخلية — الأمن العام</a><span class="dot"> · </span><a href="https://www.khadamatmisr.gov.eg/node/14" target="_blank" rel="noopener">مركز خدمات مصر: فيش جنائي مستعجل</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <h3>ملاحظات قبل ما تروح</h3>
+    <ul class="list">
+      <li>الصحيفة الورقية بتتاخد من مراكز وأقسام الشرطة بمديريات الأمن.</li>
+      <li>لو بصماتك مسجلة، الطلب أونلاين وبيوصل بالبريد لمحل الإقامة.</li>
+    </ul>
+  </section>
+  <section class="block sources">
+    <h3>المصادر الرسمية</h3>
+    <ul class="src-list">
+      <li><a href="https://www.moi.gov.eg/PublicSecurity/Home/Department1" target="_blank" rel="noopener">وزارة الداخلية — الأمن العام<svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="src-meta">المستندات · الرسوم · الخطوات · الملاحظات</span></a></li>
+      <li><a href="https://www.khadamatmisr.gov.eg/node/14" target="_blank" rel="noopener">مركز خدمات مصر: فيش جنائي مستعجل<svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="src-meta">الملاحظات</span></a></li>
+    </ul>
+    <p class="checked">اتفحصت في 22 ديسمبر 2026</p>
   </section>
 </article>
-<article class="card" style="animation-delay:225ms">
+<article class="card" id="p-driving-license">
   <header class="card-head">
-    <span class="num" aria-hidden="true">6</span>
+    <span class="num" aria-hidden="true">06</span>
     <h2>رخصة قيادة خاصة</h2>
-    <dl class="meta">
-      <div><dt>فين</dt><dd>قسم مرور محل إقامتك.</dd></div>
-      <div><dt>أونلاين؟</dt><dd>لأ. التقديم والاختبارات في المرور.</dd></div>
-    </dl>
+    <p class="tags"><span class="tag tag-no">حضوري</span></p>
   </header>
+  <dl class="facts">
+    <div><dt>فين</dt><dd>قسم مرور محل إقامتك.</dd></div>
+    <div><dt>أونلاين؟</dt><dd>لأ. التقديم والاختبارات في المرور.</dd></div>
+  </dl>
   <section class="block">
     <h3>المستندات المطلوبة</h3>
-    <ul class="list"><li>بطاقة الرقم القومي، لإثبات الشخصية ومحل الإقامة.</li><li>4 صور شمسية حديثة.</li><li>ما يفيد الحصول على شهادة إتمام مرحلة دراسية أو شهادة محو الأمية من الهيئة العامة لمحو الأمية وتعليم الكبار.</li><li>إثبات اللياقة الطبية بشهادتين طبيتين (باطني وعيون) مع تحديد فصيلة الدم.</li><li>نموذج 256 مرور ونموذج الاختبار الشفهي.</li></ul>
-    <p class="source"><span>المصدر: </span><span>محافظة الإسكندرية — رخصة القيادة</span><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <ul class="checklist">
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>بطاقة الرقم القومي، لإثبات الشخصية ومحل الإقامة.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>4 صور شمسية حديثة.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>ما يفيد الحصول على شهادة إتمام مرحلة دراسية أو شهادة محو الأمية من الهيئة العامة لمحو الأمية وتعليم الكبار.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>إثبات اللياقة الطبية بشهادتين طبيتين (باطني وعيون) مع تحديد فصيلة الدم.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>نموذج 256 مرور ونموذج الاختبار الشفهي.</span></li>
+    </ul>
   </section>
   <section class="block">
     <h3>الرسوم</h3>
-    <p class="lead">الموقع الرسمي مش بينشر رقم إجمالي</p>
-    <p class="note-text">من أول أكتوبر 2026 اتطبق نظام الشباك الواحد: بتدفع قيمة الخدمة المعلنة على اللوحة الإرشادية في وحدة المرور حسب نوع الرخصة، بالتحصيل الإلكتروني، وممنوع دفع أي مبالغ تانية تحت أي مسمى غير المخالفات.</p>
-    <p class="source"><span>المصدر: </span><a href="https://moi.gov.eg/news/getdetails?newsId=e59ca651-7f58-45c2-9ffe-62481b6dd47f" target="_blank" rel="noopener">وزارة الداخلية — بيان 30 سبتمبر 2026</a><span class="dot"> · </span><a href="https://traffic.moi.gov.eg/Arabic/OurServices/InfoServices/TrafficLaw/Pages/Fees-tax-table.aspx" target="_blank" rel="noopener">بوابة مرور مصر — جدول الرسوم</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <p class="fee-single">الموقع الرسمي مش بينشر رقم إجمالي</p>
+    <p class="note">من أول أكتوبر 2026 اتطبق نظام الشباك الواحد: بتدفع قيمة الخدمة المعلنة على اللوحة الإرشادية في وحدة المرور حسب نوع الرخصة، بالتحصيل الإلكتروني، وممنوع دفع أي مبالغ تانية تحت أي مسمى غير المخالفات.</p>
   </section>
   <section class="block">
     <h3>الخطوات بالترتيب</h3>
-    <ol class="steps"><li>تجهّز الشهادتين الطبيتين وشهادة التعليم أو محو الأمية والصور.</li><li>تقدّم في مرور محل إقامتك وتشتري النموذج 256 مرور.</li><li>تعدّي الاختبار النظري والعملي في القيادة وقواعد وآداب المرور.</li><li>تسدد قيمة الخدمة المعلنة في وحدة المرور وتستلم الرخصة.</li></ol>
-    <p class="note-text">السن لا يقل عن 18 عامًا.</p>
-    <p class="source"><span>المصدر: </span><span>محافظة الإسكندرية — رخصة القيادة</span><span class="dot"> · </span><a href="https://moi.gov.eg/news/getdetails?newsId=e59ca651-7f58-45c2-9ffe-62481b6dd47f" target="_blank" rel="noopener">وزارة الداخلية — بيان 30 سبتمبر 2026</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <ol class="steps">
+      <li>تجهّز الشهادتين الطبيتين وشهادة التعليم أو محو الأمية والصور.</li>
+      <li>تقدّم في مرور محل إقامتك وتشتري النموذج 256 مرور.</li>
+      <li>تعدّي الاختبار النظري والعملي في القيادة وقواعد وآداب المرور.</li>
+      <li>تسدد قيمة الخدمة المعلنة في وحدة المرور وتستلم الرخصة.</li>
+    </ol>
+    <p class="note">السن لا يقل عن 18 عامًا.</p>
   </section>
   <section class="block">
-    <h3>ملاحظات</h3>
-    <div class="note"><h4>قبل ما تروح</h4><ul class="list"><li>من أكتوبر 2026 اتلغى شرط تقديم معدات السلامة والطوارئ (طفاية الحريق، حقيبة الإسعافات، المثلث العاكس) عند الإصدار أو التجديد.</li><li>جدول الرسوم في قانون المرور فيه أرقام قديمة، فمش بنكتبها كتكلفة. الرقم اللي بيتحسب هو المعلن في الوحدة.</li></ul></div>
-    <p class="source"><span>المصدر: </span><a href="https://moi.gov.eg/news/getdetails?newsId=e59ca651-7f58-45c2-9ffe-62481b6dd47f" target="_blank" rel="noopener">وزارة الداخلية — بيان 30 سبتمبر 2026</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <h3>ملاحظات قبل ما تروح</h3>
+    <ul class="list">
+      <li>من أكتوبر 2026 اتلغى شرط تقديم معدات السلامة والطوارئ (طفاية الحريق، حقيبة الإسعافات، المثلث العاكس) عند الإصدار أو التجديد.</li>
+      <li>جدول الرسوم في قانون المرور فيه أرقام قديمة، فمش بنكتبها كتكلفة. الرقم اللي بيتحسب هو المعلن في الوحدة.</li>
+    </ul>
+  </section>
+  <section class="block sources">
+    <h3>المصادر الرسمية</h3>
+    <ul class="src-list">
+      <li class="src-plain"><span>محافظة الإسكندرية — رخصة القيادة<span class="src-meta">المستندات · الخطوات</span></span></li>
+      <li><a href="https://moi.gov.eg/news/getdetails?newsId=e59ca651-7f58-45c2-9ffe-62481b6dd47f" target="_blank" rel="noopener">وزارة الداخلية — بيان 30 سبتمبر 2026<svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="src-meta">الرسوم · الخطوات · الملاحظات</span></a></li>
+      <li><a href="https://traffic.moi.gov.eg/Arabic/OurServices/InfoServices/TrafficLaw/Pages/Fees-tax-table.aspx" target="_blank" rel="noopener">بوابة مرور مصر — جدول الرسوم<svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="src-meta">الرسوم</span></a></li>
+    </ul>
+    <p class="checked">اتفحصت في 22 ديسمبر 2026</p>
   </section>
 </article>
-<article class="card" style="animation-delay:270ms">
+<article class="card" id="p-tax-card">
   <header class="card-head">
-    <span class="num" aria-hidden="true">7</span>
+    <span class="num" aria-hidden="true">07</span>
     <h2>بطاقة ضريبية</h2>
-    <dl class="meta">
-      <div><dt>فين</dt><dd>المنظومة الضريبية الإلكترونية، أو المكاتب الأمامية، أو المأمورية المختصة للمأموريات غير المدمجة.</dd></div>
-      <div><dt>أونلاين؟</dt><dd>نعم، التقديم على المنظومة الإلكترونية لحظي.</dd></div>
-    </dl>
+    <p class="tags"><span class="tag tag-ok">أونلاين</span></p>
   </header>
+  <dl class="facts">
+    <div><dt>فين</dt><dd>المنظومة الضريبية الإلكترونية، أو المكاتب الأمامية، أو المأمورية المختصة للمأموريات غير المدمجة.</dd></div>
+    <div><dt>أونلاين؟</dt><dd>نعم، التقديم على المنظومة الإلكترونية لحظي.</dd></div>
+  </dl>
   <section class="block">
     <h3>المستندات المطلوبة</h3>
-    <ul class="list"><li>بطاقة الرقم القومي أو جواز السفر.</li><li>عقد شركات الأشخاص، أو قرار التأسيس لشركات الأموال.</li><li>السجل التجاري إن وجد.</li><li>عقد الإيجار أو التمليك.</li><li>البطاقة الاستيرادية أو التصديرية إن وجدت.</li><li>توكيل أو تفويض مصدق على صحة توقيع مصدره من أحد البنوك.</li><li>إثبات القيد في النقابة ورقم قيد مزاولة المهنة في الأنشطة اللي بتتطلب كده.</li></ul>
-    <p class="source"><span>المصدر: </span><a href="https://portal.eta.gov.eg/sites/default/files/2025-08/guide.of_.the_.egyptian.tax_.authority.services.second%20edition.pdf" target="_blank" rel="noopener">مصلحة الضرائب — دليل الخدمات</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <ul class="checklist">
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>بطاقة الرقم القومي أو جواز السفر.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>عقد شركات الأشخاص، أو قرار التأسيس لشركات الأموال.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>السجل التجاري إن وجد.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>عقد الإيجار أو التمليك.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>البطاقة الاستيرادية أو التصديرية إن وجدت.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>توكيل أو تفويض مصدق على صحة توقيع مصدره من أحد البنوك.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>إثبات القيد في النقابة ورقم قيد مزاولة المهنة في الأنشطة اللي بتتطلب كده.</span></li>
+    </ul>
   </section>
   <section class="block">
     <h3>الرسوم</h3>
-    <dl class="facts"><div class="fact"><dt>رسوم الخدمة</dt><dd>لا توجد رسوم</dd></div></dl>
-    <p class="note-text">نفس الشيء في التجديد وبدل الفاقد والتالف: لا توجد رسوم.</p>
-    <p class="source"><span>المصدر: </span><a href="https://portal.eta.gov.eg/sites/default/files/2025-08/guide.of_.the_.egyptian.tax_.authority.services.second%20edition.pdf" target="_blank" rel="noopener">مصلحة الضرائب — دليل الخدمات</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <p class="fee-single">لا توجد رسوم</p>
+    <p class="note">نفس الشيء في التجديد وبدل الفاقد والتالف: لا توجد رسوم.</p>
   </section>
   <section class="block">
     <h3>الخطوات بالترتيب</h3>
-    <ol class="steps"><li>تقدّم بنموذج 1 تسجيل للشخص الطبيعي، أو نموذج 2 للشخص الاعتباري، مع المستندات، خلال 30 يومًا من مزاولة النشاط أو الخضوع لضريبة القيمة المضافة.</li><li>بيتم مراجعة الطلب والتحقق من البيانات. لو ناقص، بيوصلك إخطار على صفحتك لاستيفاء البيانات.</li><li>لو الطلب مستوفي، بيتم إصدار رقم التسجيل (البطاقة الضريبية) وشهادة القيمة المضافة خلال 5 أيام عمل.</li></ol>
-    <p class="note-text">التسجيل الجديد بيستدعي زيارة ميدانية لمقر المنشأة.</p>
-    <p class="source"><span>المصدر: </span><a href="https://portal.eta.gov.eg/sites/default/files/2025-08/guide.of_.the_.egyptian.tax_.authority.services.second%20edition.pdf" target="_blank" rel="noopener">مصلحة الضرائب — دليل الخدمات</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <ol class="steps">
+      <li>تقدّم بنموذج 1 تسجيل للشخص الطبيعي، أو نموذج 2 للشخص الاعتباري، مع المستندات، خلال 30 يومًا من مزاولة النشاط أو الخضوع لضريبة القيمة المضافة.</li>
+      <li>بيتم مراجعة الطلب والتحقق من البيانات. لو ناقص، بيوصلك إخطار على صفحتك لاستيفاء البيانات.</li>
+      <li>لو الطلب مستوفي، بيتم إصدار رقم التسجيل (البطاقة الضريبية) وشهادة القيمة المضافة خلال 5 أيام عمل.</li>
+    </ol>
+    <p class="note">التسجيل الجديد بيستدعي زيارة ميدانية لمقر المنشأة.</p>
   </section>
   <section class="block">
-    <h3>ملاحظات</h3>
-    <div class="note"><h4>قبل ما تروح</h4><ul class="list"><li>مدة سريان البطاقة وشهادة التسجيل 5 سنوات من تاريخ الإصدار.</li><li>في بدل الفاقد: محضر شرطة بالفقد. وفي التجديد أو بدل التالف: بتسلّم الأصل في المكاتب الأمامية.</li></ul></div>
-    <p class="source"><span>المصدر: </span><a href="https://portal.eta.gov.eg/sites/default/files/2025-08/guide.of_.the_.egyptian.tax_.authority.services.second%20edition.pdf" target="_blank" rel="noopener">مصلحة الضرائب — دليل الخدمات</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <h3>ملاحظات قبل ما تروح</h3>
+    <ul class="list">
+      <li>مدة سريان البطاقة وشهادة التسجيل 5 سنوات من تاريخ الإصدار.</li>
+      <li>في بدل الفاقد: محضر شرطة بالفقد. وفي التجديد أو بدل التالف: بتسلّم الأصل في المكاتب الأمامية.</li>
+    </ul>
+  </section>
+  <section class="block sources">
+    <h3>المصادر الرسمية</h3>
+    <ul class="src-list">
+      <li><a href="https://portal.eta.gov.eg/sites/default/files/2025-08/guide.of_.the_.egyptian.tax_.authority.services.second%20edition.pdf" target="_blank" rel="noopener">مصلحة الضرائب — دليل الخدمات<svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="src-meta">المستندات · الرسوم · الخطوات · الملاحظات</span></a></li>
+    </ul>
+    <p class="checked">اتفحصت في 22 ديسمبر 2026</p>
   </section>
 </article>
-<article class="card" style="animation-delay:315ms">
+<article class="card" id="p-commercial-register">
   <header class="card-head">
-    <span class="num" aria-hidden="true">8</span>
+    <span class="num" aria-hidden="true">08</span>
     <h2>سجل تجاري</h2>
-    <dl class="meta">
-      <div><dt>فين</dt><dd>مكتب السجل التجاري المختص وفقًا لعنوان المنشأة. وفي خدمات إلكترونية على بوابة الجهاز.</dd></div>
-      <div><dt>أونلاين؟</dt><dd>جزئيًا. في خدمات زي مستخرج السجل وشهادة البيانات أونلاين، والقيد نفسه في المكتب.</dd></div>
-    </dl>
+    <p class="tags"><span class="tag tag-part">أونلاين جزئيًا</span></p>
   </header>
+  <dl class="facts">
+    <div><dt>فين</dt><dd>مكتب السجل التجاري المختص وفقًا لعنوان المنشأة. وفي خدمات إلكترونية على بوابة الجهاز.</dd></div>
+    <div><dt>أونلاين؟</dt><dd>جزئيًا. في خدمات زي مستخرج السجل وشهادة البيانات أونلاين، والقيد نفسه في المكتب.</dd></div>
+  </dl>
   <section class="block">
     <h3>المستندات المطلوبة</h3>
-    <ul class="list"><li>أصل أو صورة بطاقة الرقم القومي حسب الأحوال.</li><li>صورة البطاقة الضريبية بعد الاطلاع على الأصل.</li><li>صورة توكيل رسمي بعد الاطلاع على الأصل، حال وجود وكيل عن صاحب المنشأة.</li><li>موافقات وتراخيص بعض الجهات، في حالة ممارسة أنشطة معينة.</li></ul>
-    <p class="source"><span>المصدر: </span><a href="https://www.itda.gov.eg/sgl.aspx" target="_blank" rel="noopener">جهاز تنمية التجارة — السجل التجاري</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <ul class="checklist">
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>أصل أو صورة بطاقة الرقم القومي حسب الأحوال.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>صورة البطاقة الضريبية بعد الاطلاع على الأصل.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>صورة توكيل رسمي بعد الاطلاع على الأصل، حال وجود وكيل عن صاحب المنشأة.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>موافقات وتراخيص بعض الجهات، في حالة ممارسة أنشطة معينة.</span></li>
+    </ul>
   </section>
   <section class="block">
     <h3>الرسوم</h3>
-    <p class="lead">الجهاز مش بينشرها على صفحة الخدمة</p>
-    <p class="note-text">الرسوم بتتحسب حسب نوع الخدمة والقيد، وبتتدفع في خطوة السداد على البوابة الإلكترونية أو في المكتب.</p>
-    <p class="source"><span>المصدر: </span><a href="https://itda.gov.eg/registry.aspx" target="_blank" rel="noopener">جهاز تنمية التجارة — الخدمات الرقمية</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <p class="fee-single">الجهاز مش بينشرها على صفحة الخدمة</p>
+    <p class="note">الرسوم بتتحسب حسب نوع الخدمة والقيد، وبتتدفع في خطوة السداد على البوابة الإلكترونية أو في المكتب.</p>
   </section>
   <section class="block">
     <h3>الخطوات بالترتيب</h3>
-    <ol class="steps"><li>تستخرج البطاقة الضريبية من مأمورية الضرائب المختصة بمقر النشاط.</li><li>تستخرج شهادة مزاولة النشاط من الغرفة المختصة، طبقًا لعنوان ونشاط المنشأة.</li><li>تروح مكتب السجل التجاري المختص وفقًا لعنوان المنشأة وتقدّم المستندات وتقيد.</li></ol>
-    <p class="note-text">لو بتقيد شركة: توثيق عقد التأسيس في المحكمة أو الشهر العقاري أو الهيئة المختصة، وبعدها البطاقة الضريبية، وشهادة مزاولة النشاط من الغرفة التجارية، وبعدها القيد.</p>
-    <p class="source"><span>المصدر: </span><a href="https://www.itda.gov.eg/sgl.aspx" target="_blank" rel="noopener">جهاز تنمية التجارة — السجل التجاري</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <ol class="steps">
+      <li>تستخرج البطاقة الضريبية من مأمورية الضرائب المختصة بمقر النشاط.</li>
+      <li>تستخرج شهادة مزاولة النشاط من الغرفة المختصة، طبقًا لعنوان ونشاط المنشأة.</li>
+      <li>تروح مكتب السجل التجاري المختص وفقًا لعنوان المنشأة وتقدّم المستندات وتقيد.</li>
+    </ol>
+    <p class="note">لو بتقيد شركة: توثيق عقد التأسيس في المحكمة أو الشهر العقاري أو الهيئة المختصة، وبعدها البطاقة الضريبية، وشهادة مزاولة النشاط من الغرفة التجارية، وبعدها القيد.</p>
   </section>
   <section class="block">
-    <h3>ملاحظات</h3>
-    <div class="note"><h4>قبل ما تروح</h4><ul class="list"><li>الترتيب مهم: البطاقة الضريبية الأول، بعدها شهادة الغرفة، بعدها القيد.</li><li>في خدمات إلكترونية كتير على بوابة الجهاز: مستخرج السجل، شهادة بيانات، شهادة سلبية، حجز مواعيد، تعديل بيانات السجل.</li></ul></div>
-    <p class="source"><span>المصدر: </span><a href="https://www.itda.gov.eg/sgl.aspx" target="_blank" rel="noopener">جهاز تنمية التجارة — السجل التجاري</a><span class="dot"> · </span><a href="https://itda.gov.eg/registry.aspx" target="_blank" rel="noopener">جهاز تنمية التجارة — الخدمات الرقمية</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <h3>ملاحظات قبل ما تروح</h3>
+    <ul class="list">
+      <li>الترتيب مهم: البطاقة الضريبية الأول، بعدها شهادة الغرفة، بعدها القيد.</li>
+      <li>في خدمات إلكترونية كتير على بوابة الجهاز: مستخرج السجل، شهادة بيانات، شهادة سلبية، حجز مواعيد، تعديل بيانات السجل.</li>
+    </ul>
+  </section>
+  <section class="block sources">
+    <h3>المصادر الرسمية</h3>
+    <ul class="src-list">
+      <li><a href="https://www.itda.gov.eg/sgl.aspx" target="_blank" rel="noopener">جهاز تنمية التجارة — السجل التجاري<svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="src-meta">المستندات · الخطوات · الملاحظات</span></a></li>
+      <li><a href="https://itda.gov.eg/registry.aspx" target="_blank" rel="noopener">جهاز تنمية التجارة — الخدمات الرقمية<svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="src-meta">الرسوم · الملاحظات</span></a></li>
+    </ul>
+    <p class="checked">اتفحصت في 22 ديسمبر 2026</p>
   </section>
 </article>
-<article class="card" style="animation-delay:360ms">
+<article class="card" id="p-power-of-attorney">
   <header class="card-head">
-    <span class="num" aria-hidden="true">9</span>
+    <span class="num" aria-hidden="true">09</span>
     <h2>توكيل رسمي عام</h2>
-    <dl class="meta">
-      <div><dt>فين</dt><dd>مكتب توثيق الشهر العقاري، وفي مراكز خدمات مصر.</dd></div>
-      <div><dt>أونلاين؟</dt><dd>لأ. التوكيل بيتعمل بحضور الأطراف في مكتب التوثيق.</dd></div>
-    </dl>
+    <p class="tags"><span class="tag tag-no">حضوري</span></p>
   </header>
+  <dl class="facts">
+    <div><dt>فين</dt><dd>مكتب توثيق الشهر العقاري، وفي مراكز خدمات مصر.</dd></div>
+    <div><dt>أونلاين؟</dt><dd>لأ. التوكيل بيتعمل بحضور الأطراف في مكتب التوثيق.</dd></div>
+  </dl>
   <section class="block">
     <h3>المستندات المطلوبة</h3>
-    <ul class="list"><li>صورة ضوئية لبطاقة المواطن.</li><li>صور ضوئية للمحامي أو المحامين.</li><li>سند الصفة عند التوكيل عن الغير.</li></ul>
-    <p class="source"><span>المصدر: </span><a href="https://www.khadamatmisr.gov.eg/node/37" target="_blank" rel="noopener">مركز خدمات مصر: توكيل رسمي عام</a><span class="dot"> · </span><a href="https://www.khadamatmisr.gov.eg/node/40" target="_blank" rel="noopener">مركز خدمات مصر: توكيل عام قضايا</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <ul class="checklist">
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>صورة ضوئية لبطاقة المواطن.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>صور ضوئية للمحامي أو المحامين.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>سند الصفة عند التوكيل عن الغير.</span></li>
+    </ul>
   </section>
   <section class="block">
     <h3>الرسوم</h3>
-    <p class="lead">الصفحات الرسمية مش بتنشر الرسم</p>
-    <p class="note-text">الرسم بيتحدد في مكتب التوثيق حسب نوع التوكيل وعدد الأطراف، واسأل عليه في المكتب قبل ما تروح.</p>
-    <p class="source"><span>المصدر: </span><a href="https://moj.gov.eg/department/قطاع-الشهر-العقاري-والتوثيق" target="_blank" rel="noopener">وزارة العدل — الشهر العقاري</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <p class="fee-single">الصفحات الرسمية مش بتنشر الرسم</p>
+    <p class="note">الرسم بيتحدد في مكتب التوثيق حسب نوع التوكيل وعدد الأطراف، واسأل عليه في المكتب قبل ما تروح.</p>
   </section>
   <section class="block">
     <h3>الخطوات بالترتيب</h3>
-    <ol class="steps"><li>تجهّز صورة بطاقتك وصور المحامي أو المحامين.</li><li>لو بتوكّل عن حد تاني، جهّز سند الصفة.</li><li>تروح مكتب التوثيق أو مركز خدمات مصر وتقدّم.</li></ol>
-    <p class="note-text">الجهة الرسمية مش ناشرة خطوات مرتبة للتوكيل؛ اللي منشور هو المستندات وأماكن التقديم.</p>
-    <p class="source"><span>المصدر: </span><a href="https://www.khadamatmisr.gov.eg/node/37" target="_blank" rel="noopener">مركز خدمات مصر: توكيل رسمي عام</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <ol class="steps">
+      <li>تجهّز صورة بطاقتك وصور المحامي أو المحامين.</li>
+      <li>لو بتوكّل عن حد تاني، جهّز سند الصفة.</li>
+      <li>تروح مكتب التوثيق أو مركز خدمات مصر وتقدّم.</li>
+    </ol>
+    <p class="note">الجهة الرسمية مش ناشرة خطوات مرتبة للتوكيل؛ اللي منشور هو المستندات وأماكن التقديم.</p>
   </section>
   <section class="block">
-    <h3>ملاحظات</h3>
-    <div class="note"><h4>قبل ما تروح</h4><ul class="list"><li>في أنواع متعددة: توكيل رسمي عام، توكيل عام قضايا، توكيل عام مخصص، توكيل رسمي عام شامل، وتوكيلات خاصة زي البيع وإدارة السيارة.</li><li>خدمات التوثيق متاحة في مراكز خدمات مصر في محافظات مختلفة.</li></ul></div>
-    <p class="source"><span>المصدر: </span><a href="https://www.khadamatmisr.gov.eg/node/37" target="_blank" rel="noopener">مركز خدمات مصر: توكيل رسمي عام</a><span class="dot"> · </span><a href="https://www.khadamatmisr.gov.eg/node/40" target="_blank" rel="noopener">مركز خدمات مصر: توكيل عام قضايا</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <h3>ملاحظات قبل ما تروح</h3>
+    <ul class="list">
+      <li>في أنواع متعددة: توكيل رسمي عام، توكيل عام قضايا، توكيل عام مخصص، توكيل رسمي عام شامل، وتوكيلات خاصة زي البيع وإدارة السيارة.</li>
+      <li>خدمات التوثيق متاحة في مراكز خدمات مصر في محافظات مختلفة.</li>
+    </ul>
+  </section>
+  <section class="block sources">
+    <h3>المصادر الرسمية</h3>
+    <ul class="src-list">
+      <li><a href="https://www.khadamatmisr.gov.eg/node/37" target="_blank" rel="noopener">مركز خدمات مصر: توكيل رسمي عام<svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="src-meta">المستندات · الخطوات · الملاحظات</span></a></li>
+      <li><a href="https://www.khadamatmisr.gov.eg/node/40" target="_blank" rel="noopener">مركز خدمات مصر: توكيل عام قضايا<svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="src-meta">المستندات · الملاحظات</span></a></li>
+      <li><a href="https://moj.gov.eg/department/قطاع-الشهر-العقاري-والتوثيق" target="_blank" rel="noopener">وزارة العدل — الشهر العقاري<svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="src-meta">الرسوم</span></a></li>
+    </ul>
+    <p class="checked">اتفحصت في 22 ديسمبر 2026</p>
   </section>
 </article>
-<article class="card" style="animation-delay:360ms">
+<article class="card" id="p-family-record">
   <header class="card-head">
     <span class="num" aria-hidden="true">10</span>
     <h2>قيد عائلي أو فردي مميكن</h2>
-    <dl class="meta">
-      <div><dt>فين</dt><dd>قطاع الأحوال المدنية والسجلات المدنية، وفي مركز خدمات مصر.</dd></div>
-      <div><dt>أونلاين؟</dt><dd>صورة القيد العائلي المميكن ممكن تتطلب أونلاين من موقع القطاع بحساب.</dd></div>
-    </dl>
+    <p class="tags"><span class="tag tag-part">أونلاين جزئيًا</span></p>
   </header>
+  <dl class="facts">
+    <div><dt>فين</dt><dd>قطاع الأحوال المدنية والسجلات المدنية، وفي مركز خدمات مصر.</dd></div>
+    <div><dt>أونلاين؟</dt><dd>صورة القيد العائلي المميكن ممكن تتطلب أونلاين من موقع القطاع بحساب.</dd></div>
+  </dl>
   <section class="block">
     <h3>المستندات المطلوبة</h3>
-    <ul class="list"><li>صور بطاقات الزوجين.</li><li>قسمية الزواج أو الطلاق.</li><li>شهادات ميلاد الأطفال إن وجد.</li><li>شهادات الوفاة إن وجد.</li></ul>
-    <p class="source"><span>المصدر: </span><a href="https://www.khadamatmisr.gov.eg/node/66" target="_blank" rel="noopener">مركز خدمات مصر: قيد عائلي مطبوع مسبقًا</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <ul class="checklist">
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>صور بطاقات الزوجين.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>قسمية الزواج أو الطلاق.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>شهادات ميلاد الأطفال إن وجد.</span></li>
+      <li><svg class="ico-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5l5 5 11-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>شهادات الوفاة إن وجد.</span></li>
+    </ul>
   </section>
   <section class="block">
     <h3>الرسوم</h3>
-    <p class="lead">الموقع الرسمي مش بينشر الرسم</p>
-    <p class="note-text">الرسم بيتحدد في السجل المدني، ومفيش رقم رسمي منشور.</p>
-    <p class="source"><span>المصدر: </span><a href="https://cso.moi.gov.eg/questions" target="_blank" rel="noopener">الأحوال المدنية — أسئلة شائعة</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <p class="fee-single">الموقع الرسمي مش بينشر الرسم</p>
+    <p class="note">الرسم بيتحدد في السجل المدني، ومفيش رقم رسمي منشور.</p>
   </section>
   <section class="block">
     <h3>الخطوات بالترتيب</h3>
-    <ol class="steps"><li>تجهّز المستندات اللي بتخص أسرتك.</li><li>تقدّم في السجل المدني أو مركز خدمات مصر.</li></ol>
-    <p class="note-text">الجهة الرسمية مش ناشرة خطوات مرتبة للقيد العائلي؛ اللي منشور هو المستندات.</p>
-    <p class="source"><span>المصدر: </span><a href="https://www.khadamatmisr.gov.eg/node/66" target="_blank" rel="noopener">مركز خدمات مصر: قيد عائلي مطبوع مسبقًا</a><span class="dot"> · </span><a href="https://cso.moi.gov.eg/about" target="_blank" rel="noopener">الأحوال المدنية — دليل الخدمات</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <ol class="steps">
+      <li>تجهّز المستندات اللي بتخص أسرتك.</li>
+      <li>تقدّم في السجل المدني أو مركز خدمات مصر.</li>
+    </ol>
+    <p class="note">الجهة الرسمية مش ناشرة خطوات مرتبة للقيد العائلي؛ اللي منشور هو المستندات.</p>
   </section>
   <section class="block">
-    <h3>ملاحظات</h3>
-    <div class="note"><h4>قبل ما تروح</h4><ul class="list"><li>القطاع بيصدر قيد الأسرة عائلي وفردي، مميكن، وكذلك باللغات الأجنبية.</li><li>صورة قيد عائلي مميكن ثاني مرة متاحة أونلاين من موقع القطاع.</li></ul></div>
-    <p class="source"><span>المصدر: </span><a href="https://cso.moi.gov.eg/about" target="_blank" rel="noopener">الأحوال المدنية — دليل الخدمات</a><span class="dot"> · </span><a href="https://cso.moi.gov.eg/questions" target="_blank" rel="noopener">الأحوال المدنية — أسئلة شائعة</a><span> · اتفحص 22 ديسمبر 2026</span></p>
+    <h3>ملاحظات قبل ما تروح</h3>
+    <ul class="list">
+      <li>القطاع بيصدر قيد الأسرة عائلي وفردي، مميكن، وكذلك باللغات الأجنبية.</li>
+      <li>صورة قيد عائلي مميكن ثاني مرة متاحة أونلاين من موقع القطاع.</li>
+    </ul>
   </section>
-</article></div>
-  <div id="empty" hidden class="empty">
-    <p>مفيش ورقة بالاسم ده. جرّب كلمة أبسط، زي «ميلاد» أو «جواز» أو «فيش».</p>
-    <button type="button" class="chip" id="reset">رجّع كل الأوراق</button>
+  <section class="block sources">
+    <h3>المصادر الرسمية</h3>
+    <ul class="src-list">
+      <li><a href="https://www.khadamatmisr.gov.eg/node/66" target="_blank" rel="noopener">مركز خدمات مصر: قيد عائلي مطبوع مسبقًا<svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="src-meta">المستندات · الخطوات</span></a></li>
+      <li><a href="https://cso.moi.gov.eg/questions" target="_blank" rel="noopener">الأحوال المدنية — أسئلة شائعة<svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="src-meta">الرسوم · الملاحظات</span></a></li>
+      <li><a href="https://cso.moi.gov.eg/about" target="_blank" rel="noopener">الأحوال المدنية — دليل الخدمات<svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="src-meta">الخطوات · الملاحظات</span></a></li>
+    </ul>
+    <p class="checked">اتفحصت في 22 ديسمبر 2026</p>
+  </section>
+</article>
+      </div>
+      <div class="empty" id="empty" hidden>
+        <p>مفيش ورقة بالاسم ده. جرّب كلمة تانية، أو ابدأ من <a href="#contents">المحتويات</a>.</p>
+        <button type="button" class="btn" id="reset">امسح البحث وارجع للكل</button>
+      </div>
+    </div>
   </div>
 
-  <footer>
-    كل الأرقام والمستندات فوق من الصفحات الحكومية المذكورة تحت كل جزء، واتفحصت في 22 ديسمبر 2026. الصفحة دي دليل مش جهة إصدار: هي مش بتقدّم طلبات ولا بتاخد فلوس، والكلمة الأخيرة دايمًا للصفحة الرسمية.
-  </footer>
+  <section class="method" id="method" aria-labelledby="method-h">
+    <div>
+      <h2 id="method-h">إزاي بنتأكد من كل معلومة</h2>
+      <p>كل مستند ورسم وخطوة في الصفحة دي متأخدين من صفحة رسمية منشورة، ولينك الصفحة جنب كل جزء في «المصادر الرسمية». لما الجهة ما تنشرش رقم الرسم، بنكتب إنه غير منشور بدل ما نخمّن رقم.</p>
+      <p class="fine">آخر فحص لكل الأوراق: 22 ديسمبر 2026. لو لقيت معلومة اتغيرت، الصفحة الرسمية هي المرجع.</p>
+    </div>
+    <figure>
+      <img src="assets/counter-900.jpg" srcset="assets/counter-560.jpg 560w, assets/counter-900.jpg 900w"
+           sizes="(min-width: 760px) 34vw, 92vw" width="900" height="600" loading="lazy"
+           alt="شخص بيقدّم أوراقه لموظفة على شباك خدمة">
+      <figcaption class="fine">صورة توضيحية · Pexels</figcaption>
+    </figure>
+  </section>
 </main>
+
+<footer>
+  <p>كل الأرقام والمستندات فوق من الصفحات الحكومية المذكورة تحت كل جزء، واتفحصت في 22 ديسمبر 2026. الصفحة دي دليل مش جهة إصدار: هي مش بتقدّم طلبات ولا بتاخد فلوس، والكلمة الأخيرة دايمًا للصفحة الرسمية.</p>
+  <p class="fine">الصور من Pexels برخصة الاستخدام المجاني:</p>
+  <ul class="foot-links">
+    <li><a href="https://www.pexels.com/photo/handing-out-of-documents-7821684/" target="_blank" rel="noopener">صورة الغلاف</a></li>
+    <li><a href="https://www.pexels.com/photo/recpetionist-helping-man-fill-out-papers-8465067/" target="_blank" rel="noopener">صورة الشباك</a></li>
+  </ul>
+</footer>
+
 <script>
-const DATA = [{"id": "national-id", "title": "بطاقة الرقم القومي", "aka": ["بطاقه", "بطاقة شخصية", "البطاقة", "رقم قومي", "تجديد بطاقة", "بدل فاقد بطاقة", "بدل تالف بطاقة", "استمارة", "الرقم القومى"], "where": "مكتب السجل المدني التابع لمحل سكنك. أول مرة لازم تحضر بنفسك عشان التصوير.", "online": "جزئيًا. التجديد وبدل الفاقد أونلاين بشروط، وأول مرة لأ.", "docs": {"items": ["نموذج طلب البطاقة، بتشتريه من المكتب.", "مستند إثبات الإقامة: بطاقة الأب أو الأم.", "حضور أحد الأقارب حتى الدرجة الرابعة ببطاقته كضامن للشخصية.", "في بدل الفاقد أو التالف: البطاقة التالفة، أو محضر إثبات الفقد."], "sources": [{"label": "محافظة الدقهلية — تفاصيل الخدمة", "url": "http://www.dakahliya.gov.eg/SitePages/servPoliceDetails.aspx?ID=1"}, {"label": "محافظة الدقهلية — بدل فاقد أو تالف", "url": "http://www.dakahliya.gov.eg/SitePages/servPoliceDetails.aspx?ID=2"}, {"label": "مركز خدمات مصر — تجديد بطاقة الرقم القومي", "url": "https://www.khadamatmisr.gov.eg/node/61"}, {"label": "مركز خدمات مصر — بدل فاقد رقم قومي", "url": "https://www.khadamatmisr.gov.eg/node/62"}]}, "fee": {"lines": [{"label": "الرسوم", "value": "الموقع الرسمي مش بينشر الرسم"}], "note": "صفحات المحافظات بتذكر أرقام قديمة من غير تاريخ، فمش بنكتبها. الرسم بيتحدد في السجل المدني حسب نوع الاستمارة، واسأل على الرسم النهائي قبل ما تدفع.", "sources": [{"label": "قطاع الأحوال المدنية — الأسئلة الشائعة", "url": "https://cso.moi.gov.eg/questions"}]}, "steps": {"items": ["تشتري النموذج، تملأ البيانات، وتعتمده من جهة الدراسة أو العمل.", "تقدّم الطلب للموظف المختص.", "تتصور في مكتب السجل.", "تستلم البطاقة بعد 15 يومًا من التقديم في المكتب."], "note": "الطلبات اللي بتتعمل من موقع القطاع بتتسلّم في 48 ساعة داخل القاهرة الكبرى و72 ساعة للمحافظات.", "sources": [{"label": "محافظة الدقهلية — تفاصيل الخدمة", "url": "http://www.dakahliya.gov.eg/SitePages/servPoliceDetails.aspx?ID=1"}, {"label": "قطاع الأحوال المدنية — الأسئلة الشائعة", "url": "https://cso.moi.gov.eg/questions"}]}, "notes": ["مدة صلاحية البطاقة 7 سنوات من تاريخ الاستخراج، والتجديد خلال 3 شهور من انتهاء المدة.", "أول مرة مينفعش أونلاين: شرط التصوير في السجل المدني التابع لمحل السكن.", "بعد مرور 7 سنوات على إصدار البطاقة، بدل الفاقد أو التالف مش أونلاين لمن هم تحت 60 سنة.", "المصري المقيم بره مصر ما يقدرش يستخرج البطاقة من خلال الإنترنت."], "sources": [{"label": "قطاع الأحوال المدنية — الأسئلة الشائعة", "url": "https://cso.moi.gov.eg/questions"}, {"label": "قطاع الأحوال المدنية — دليل الخدمات", "url": "https://cso.moi.gov.eg/about"}, {"label": "مركز خدمات مصر — تجديد بطاقة الرقم القومي", "url": "https://www.khadamatmisr.gov.eg/node/61"}]}, {"id": "birth-certificate", "title": "شهادة ميلاد مميكنة", "aka": ["شهاده ميلاد", "ميلاد", "قيد ميلاد", "شهادة ميلاد مميكنه", "وثيقة ميلاد", "بدل فاقد شهادة ميلاد"], "where": "السجل المدني أو قطاع الأحوال المدنية، أو مركز خدمات مصر. ولو بره مصر، السفارة المصرية.", "online": "صورة القيد المميكن متاحة من موقع القطاع بحساب، والأسهل إنك تحضر.", "docs": {"items": ["نموذج 40، بتشتريه وتملأه.", "إثبات شخصية مقدم الطلب.", "صورة ضوئية من شهادة الميلاد إن وجدت.", "في مركز خدمات مصر: بطاقة المواطن."], "sources": [{"label": "محافظة الدقهلية — شهادة الميلاد المُميكنة", "url": "http://www.dakahliya.gov.eg/SitePages/servPoliceDetails.aspx?ID=10"}, {"label": "مركز خدمات مصر — شهادة ميلاد مميكنة مطبوعة مسبقًا", "url": "https://www.khadamatmisr.gov.eg/node/29"}]}, "fee": {"lines": [{"label": "الرسوم", "value": "الموقع الرسمي مش بينشر الرسم"}], "note": "الرسم بيتحدد في السجل المدني حسب نوع الشهادة، ومفيش رقم رسمي منشور نقدر ننقله.", "sources": [{"label": "قطاع الأحوال المدنية — الأسئلة الشائعة", "url": "https://cso.moi.gov.eg/questions"}]}, "steps": {"items": ["تشتري النموذج 40 وتملأ البيانات.", "تقدّمه للموظف المختص.", "تستلم الشهادة في نفس اليوم."], "sources": [{"label": "محافظة الدقهلية — شهادة الميلاد المُميكنة", "url": "http://www.dakahliya.gov.eg/SitePages/servPoliceDetails.aspx?ID=10"}]}, "notes": ["اللي يحق له يطلبها: صاحب القيد، أو أحد أصحاب الشأن حتى الدرجة الثالثة، أو من يحمل توكيلًا خاصًا بالتعامل مع الأحوال المدنية.", "ممكن تُستخرج لمن ليس لديه بطاقة رقم قومي، بشرط أن تكون شهادة الميلاد المميكنة استُخرجت قبل ذلك.", "من بره مصر: السفارة المصرية بتتلقى الطلب وتبعته للقطاع، والشهادة ترجع لها عن طريق وزارة الخارجية."], "sources": [{"label": "محافظة الدقهلية — شهادة الميلاد المُميكنة", "url": "http://www.dakahliya.gov.eg/SitePages/servPoliceDetails.aspx?ID=10"}, {"label": "قطاع الأحوال المدنية — الأسئلة الشائعة", "url": "https://cso.moi.gov.eg/questions"}]}, {"id": "death-certificate", "title": "شهادة وفاة مميكنة", "aka": ["شهاده وفاه", "وفاة", "وفاه", "قيد وفاة", "وثيقة وفاة"], "where": "السجل المدني أو قطاع الأحوال المدنية، أو مركز خدمات مصر.", "online": "صورة قيد الوفاة المميكنة متاحة من موقع القطاع بحساب.", "docs": {"items": ["بطاقة المواطن."], "sources": [{"label": "مركز خدمات مصر — إصدار شهادة وفاة مميكنة", "url": "https://www.khadamatmisr.gov.eg/node/8"}]}, "fee": {"lines": [{"label": "الرسوم", "value": "الموقع الرسمي مش بينشر الرسم"}], "note": "مفيش رقم رسمي منشور لشهادة الوفاة، والرسم بيتحدد في السجل المدني.", "sources": [{"label": "قطاع الأحوال المدنية — الأسئلة الشائعة", "url": "https://cso.moi.gov.eg/questions"}]}, "steps": {"items": ["تقدّم ببطاقة المواطن في السجل المدني أو مركز خدمات مصر.", "القطاع بيصدر شهادة الوفاة المميكنة، وكذلك نسخة باللغات الأجنبية لو محتاجها."], "note": "الجهة الرسمية مش ناشرة خطوات مرتبة بالتفصيل لشهادة الوفاة؛ اللي منشور هو المستند والقناة.", "sources": [{"label": "قطاع الأحوال المدنية — دليل الخدمات", "url": "https://cso.moi.gov.eg/about"}, {"label": "مركز خدمات مصر — إصدار شهادة وفاة مميكنة", "url": "https://www.khadamatmisr.gov.eg/node/8"}]}, "notes": ["القطاع بيصدر كمان شهادة الوفاة باللغات الأجنبية.", "في حالة ساقط قيد الوفاة، القطاع بيفحص الطلب ويتابع استيفاء الأوراق لحين البت فيه."], "sources": [{"label": "قطاع الأحوال المدنية — دليل الخدمات", "url": "https://cso.moi.gov.eg/about"}, {"label": "قطاع الأحوال المدنية — الأسئلة الشائعة", "url": "https://cso.moi.gov.eg/questions"}]}, {"id": "passport", "title": "جواز سفر مصري", "aka": ["جواز", "باسبور", "باسبورت", "جواز سفر", "تجديد جواز", "بدل فاقد جواز", "جواز مستعجل", "جواز مميز"], "where": "الإدارة العامة للجوازات والهجرة والجنسية أو الفرع التابع لمحل إقامتك. مندوبيات الجوازات في المراكز التجارية والوحدات المتنقلة بتقدّم الخدمة المميزة من غير التقيد بمحل الإقامة.", "online": "لأ. النموذج بيتملأ بمعرفة صاحب الشأن، والتقديم حضوري.", "docs": {"items": ["بطاقة الرقم القومي لمن أتم 15 سنة، بشرط تكون سارية والبيانات المثبتة عليها محدّثة.", "شهادة الميلاد المميكنة (الرقم القومي) لمن هم أقل من 15 سنة.", "شهادة القيد الدراسي للطلبة والطالبات عن العام الدراسي الحالي.", "مستند التجنيد للذكور من مواليد 18 مارس 1941، ما عدا من لم يبلغوا 19 سنة.", "عدد 3 صور ملونة بخلفية بيضاء مقاس 4×6 حديثة.", "وثيقة تأمين لرعاية المسافر بالخارج سارية طول مدة سريان الجواز.", "أصل كل مستند وصورة منه للمطابقة، وجواز سفر سابق إن وجد.", "الإناث: مستند إثبات الحالة الاجتماعية إن لم تكن مذكورة في البطاقة."], "sources": [{"label": "وزارة الداخلية — المستندات اللازمة", "url": "https://www.moi.gov.eg/Passports/home/PassportRequiredPapers"}, {"label": "مركز خدمات مصر — جواز سفر جديد أو تجديد", "url": "https://www.khadamatmisr.gov.eg/node/54"}]}, "fee": {"lines": [{"label": "رسم الجواز المميكن", "value": "705 ج.م"}, {"label": "بدل فاقد أو تالف", "value": "1,155 ج.م"}, {"label": "خدمة مميزة: استخراج واستلام نفس يوم التقديم", "value": "+500 ج.م"}, {"label": "خدمة عاجلة: استخراج واستلام يوم العمل التالي", "value": "+100 ج.م"}], "note": "الخدمة المميزة متاحة بديوان الإدارة ومندوبيات المراكز التجارية والوحدات المتنقلة. الخدمة العاجلة متاحة بديوان الإدارة وأقسام الجوازات مع الالتزام بالاختصاص المكاني.", "sources": [{"label": "وزارة الداخلية — إستخراج جواز سفر", "url": "https://moi.gov.eg/passports/home/getpassport"}]}, "steps": {"items": ["تستلم نموذج 29 جوازات مميكن مجانًا من الإدارة العامة أو أحد فروعها.", "تملأ بيانات الصفحة الأولى بنفسك.", "تقدّم النموذج مع المستندات وأصولها وصورها للموظف المختص.", "تسدد الرسم المقرر.", "تستلم الجواز."], "note": "مدة الخدمة العادية مش مذكورة على موقع الوزارة. العاجلة يوم عمل واحد، والمميزة نفس يوم التقديم.", "sources": [{"label": "وزارة الداخلية — إستخراج جواز سفر", "url": "https://moi.gov.eg/passports/home/getpassport"}]}, "notes": ["الجواز شخصي لصاحبه فقط، ومينفعش تضيف عليه الزوجة أو الأبناء.", "مينفعش تعدّل أو تضيف بيانات على الجواز بعد استخراجه.", "مدة الصلاحية 7 سنوات.", "المهنة بتتكتب بالعربي بحد أقصى 32 حرف، وبالإنجليزي 35 حرف، والمسافة بين الكلمات بتتحسب حرف.", "الزوجات الراغبات في تدوين اسم الزوج بالإنجليزية لازم يقرّوا بذلك على استمارة صرف الجواز."], "sources": [{"label": "وزارة الداخلية — إستخراج جواز سفر", "url": "https://moi.gov.eg/passports/home/getpassport"}, {"label": "وزارة الداخلية — المستندات اللازمة", "url": "https://www.moi.gov.eg/Passports/home/PassportRequiredPapers"}]}, {"id": "criminal-record", "title": "فيش وتشبيه", "aka": ["فيش", "فيشه", "تشبيه", "تشبية", "صحيفة الحالة الجنائية", "حالة جنائية", "فيش جنائي", "فيش وتشبية"], "where": "220 موقع إصدار مميكن في مراكز وأقسام الشرطة على مستوى الجمهورية، من غير التقيد بمحل السكن.", "online": "نعم، لمن سبق تسجيل بصماتهم في القاعدة، والتسليم لمحل الإقامة عن طريق هيئة البريد المصري.", "docs": {"items": ["بطاقة الرقم القومي لمن بلغ 16 عامًا، أو جواز سفر سارٍ.", "شهادة ميلاد لمن هم دون 16 عامًا.", "صورة فوتوغرافية مقاس 4×6 لراغبي استخراج الصحيفة الورقية.", "بطاقة إقامة للأجانب المقيمين داخل البلاد."], "sources": [{"label": "وزارة الداخلية — قطاع الأمن العام", "url": "https://www.moi.gov.eg/PublicSecurity/Home/Department1"}]}, "fee": {"lines": [{"label": "مميكنة (بالماسح الضوئي)", "value": "42 ج.م + 5 ج.م طابع الشهيد"}, {"label": "ورقية عاجلة (حمراء)", "value": "27 ج.م + 5 ج.م طابع الشهيد"}, {"label": "ورقية عادية (خضراء)", "value": "23 ج.م + 5 ج.م طابع الشهيد"}, {"label": "مميكنة من خلال الإنترنت", "value": "84 ج.م شاملة التوصيل بالبريد + 5 ج.م طابع الشهيد"}], "note": "الأسعار دي منشورة على صفحة الوزارة نفسها، وهي المرجع.", "sources": [{"label": "وزارة الداخلية — قطاع الأمن العام", "url": "https://www.moi.gov.eg/PublicSecurity/Home/Department1"}]}, "steps": {"items": ["تروح أقرب موقع إصدار مميكن ببطاقتك، من غير التقيد بمحل السكن.", "بتتاخد البصمات بالجهاز، وبتتصور بكاميرا متصلة بوحدة الإصدار.", "الصحيفة بتتسلّم خلال 24 ساعة."], "note": "لو بتطلبها أونلاين، لازم تكون بصماتك متسجلة قبل كده.", "sources": [{"label": "وزارة الداخلية — قطاع الأمن العام", "url": "https://www.moi.gov.eg/PublicSecurity/Home/Department1"}]}, "notes": ["الصحيفة الورقية بتتاخد من مراكز وأقسام الشرطة بمديريات الأمن.", "لو بصماتك مسجلة، الطلب أونلاين وبيوصل بالبريد لمحل الإقامة."], "sources": [{"label": "وزارة الداخلية — قطاع الأمن العام", "url": "https://www.moi.gov.eg/PublicSecurity/Home/Department1"}, {"label": "مركز خدمات مصر — فيش جنائي مستعجل", "url": "https://www.khadamatmisr.gov.eg/node/14"}]}, {"id": "driving-license", "title": "رخصة قيادة خاصة", "aka": ["رخصة", "رخصه", "رخصة قيادة", "رخصة سواقة", "قيادة", "سواقة", "ليسن"], "where": "قسم مرور محل إقامتك.", "online": "لأ. التقديم والاختبارات في المرور.", "docs": {"items": ["بطاقة الرقم القومي، لإثبات الشخصية ومحل الإقامة.", "4 صور شمسية حديثة.", "ما يفيد الحصول على شهادة إتمام مرحلة دراسية أو شهادة محو الأمية من الهيئة العامة لمحو الأمية وتعليم الكبار.", "إثبات اللياقة الطبية بشهادتين طبيتين (باطني وعيون) مع تحديد فصيلة الدم.", "نموذج 256 مرور ونموذج الاختبار الشفهي."], "sources": []}, "fee": {"lines": [{"label": "الرسوم", "value": "الموقع الرسمي مش بينشر رقم إجمالي"}], "note": "من أول أكتوبر 2026 اتطبق نظام الشباك الواحد: بتدفع قيمة الخدمة المعلنة على اللوحة الإرشادية في وحدة المرور حسب نوع الرخصة، بالتحصيل الإلكتروني، وممنوع دفع أي مبالغ تانية تحت أي مسمى غير المخالفات.", "sources": [{"label": "وزارة الداخلية — بيان 30 سبتمبر 2026", "url": "https://moi.gov.eg/news/getdetails?newsId=e59ca651-7f58-45c2-9ffe-62481b6dd47f"}, {"label": "بوابة مرور مصر — جدول الرسوم", "url": "https://traffic.moi.gov.eg/Arabic/OurServices/InfoServices/TrafficLaw/Pages/Fees-tax-table.aspx"}]}, "steps": {"items": ["تجهّز الشهادتين الطبيتين وشهادة التعليم أو محو الأمية والصور.", "تقدّم في مرور محل إقامتك وتشتري النموذج 256 مرور.", "تعدّي الاختبار النظري والعملي في القيادة وقواعد وآداب المرور.", "تسدد قيمة الخدمة المعلنة في وحدة المرور وتستلم الرخصة."], "note": "السن لا يقل عن 18 عامًا.", "sources": [, {"label": "وزارة الداخلية — بيان 30 سبتمبر 2026", "url": "https://moi.gov.eg/news/getdetails?newsId=e59ca651-7f58-45c2-9ffe-62481b6dd47f"}]}, "notes": ["من أكتوبر 2026 اتلغى شرط تقديم معدات السلامة والطوارئ (طفاية الحريق، حقيبة الإسعافات، المثلث العاكس) عند الإصدار أو التجديد.", "جدول الرسوم في قانون المرور فيه أرقام قديمة، فمش بنكتبها كتكلفة. الرقم اللي بيتحسب هو المعلن في الوحدة."], "sources": [{"label": "وزارة الداخلية — بيان 30 سبتمبر 2026", "url": "https://moi.gov.eg/news/getdetails?newsId=e59ca651-7f58-45c2-9ffe-62481b6dd47f"}]}, {"id": "tax-card", "title": "بطاقة ضريبية", "aka": ["بطاقه ضريبية", "ضريبية", "ضريبة", "شهادة تسجيل ضريبي", "بطاقة ضريبيه"], "where": "المنظومة الضريبية الإلكترونية، أو المكاتب الأمامية، أو المأمورية المختصة للمأموريات غير المدمجة.", "online": "نعم، التقديم على المنظومة الإلكترونية لحظي.", "docs": {"items": ["بطاقة الرقم القومي أو جواز السفر.", "عقد شركات الأشخاص، أو قرار التأسيس لشركات الأموال.", "السجل التجاري إن وجد.", "عقد الإيجار أو التمليك.", "البطاقة الاستيرادية أو التصديرية إن وجدت.", "توكيل أو تفويض مصدق على صحة توقيع مصدره من أحد البنوك.", "إثبات القيد في النقابة ورقم قيد مزاولة المهنة في الأنشطة اللي بتتطلب كده."], "sources": [{"label": "دليل الخدمات الضريبية — مصلحة الضرائب المصرية", "url": "https://portal.eta.gov.eg/sites/default/files/2025-08/guide.of_.the_.egyptian.tax_.authority.services.second%20edition.pdf"}]}, "fee": {"lines": [{"label": "رسوم الخدمة", "value": "لا توجد رسوم"}], "note": "نفس الشيء في التجديد وبدل الفاقد والتالف: لا توجد رسوم.", "sources": [{"label": "دليل الخدمات الضريبية — مصلحة الضرائب المصرية", "url": "https://portal.eta.gov.eg/sites/default/files/2025-08/guide.of_.the_.egyptian.tax_.authority.services.second%20edition.pdf"}]}, "steps": {"items": ["تقدّم بنموذج 1 تسجيل للشخص الطبيعي، أو نموذج 2 للشخص الاعتباري، مع المستندات، خلال 30 يومًا من مزاولة النشاط أو الخضوع لضريبة القيمة المضافة.", "بيتم مراجعة الطلب والتحقق من البيانات. لو ناقص، بيوصلك إخطار على صفحتك لاستيفاء البيانات.", "لو الطلب مستوفي، بيتم إصدار رقم التسجيل (البطاقة الضريبية) وشهادة القيمة المضافة خلال 5 أيام عمل."], "note": "التسجيل الجديد بيستدعي زيارة ميدانية لمقر المنشأة.", "sources": [{"label": "دليل الخدمات الضريبية — مصلحة الضرائب المصرية", "url": "https://portal.eta.gov.eg/sites/default/files/2025-08/guide.of_.the_.egyptian.tax_.authority.services.second%20edition.pdf"}]}, "notes": ["مدة سريان البطاقة وشهادة التسجيل 5 سنوات من تاريخ الإصدار.", "في بدل الفاقد: محضر شرطة بالفقد. وفي التجديد أو بدل التالف: بتسلّم الأصل في المكاتب الأمامية."], "sources": [{"label": "دليل الخدمات الضريبية — مصلحة الضرائب المصرية", "url": "https://portal.eta.gov.eg/sites/default/files/2025-08/guide.of_.the_.egyptian.tax_.authority.services.second%20edition.pdf"}]}, {"id": "commercial-register", "title": "سجل تجاري", "aka": ["سجل", "سجل تجارى", "قيد سجل", "منشأة فردية", "شركة", "مستخرج سجل تجاري"], "where": "مكتب السجل التجاري المختص وفقًا لعنوان المنشأة. وفي خدمات إلكترونية على بوابة الجهاز.", "online": "جزئيًا. في خدمات زي مستخرج السجل وشهادة البيانات أونلاين، والقيد نفسه في المكتب.", "docs": {"items": ["أصل أو صورة بطاقة الرقم القومي حسب الأحوال.", "صورة البطاقة الضريبية بعد الاطلاع على الأصل.", "صورة توكيل رسمي بعد الاطلاع على الأصل، حال وجود وكيل عن صاحب المنشأة.", "موافقات وتراخيص بعض الجهات، في حالة ممارسة أنشطة معينة."], "sources": [{"label": "جهاز تنمية التجارة الداخلية — السجل التجاري", "url": "https://www.itda.gov.eg/sgl.aspx"}]}, "fee": {"lines": [{"label": "الرسوم", "value": "الجهاز مش بينشرها على صفحة الخدمة"}], "note": "الرسوم بتتحسب حسب نوع الخدمة والقيد، وبتتدفع في خطوة السداد على البوابة الإلكترونية أو في المكتب.", "sources": [{"label": "جهاز تنمية التجارة الداخلية — مركز الخدمات الرقمية", "url": "https://itda.gov.eg/registry.aspx"}]}, "steps": {"items": ["تستخرج البطاقة الضريبية من مأمورية الضرائب المختصة بمقر النشاط.", "تستخرج شهادة مزاولة النشاط من الغرفة المختصة، طبقًا لعنوان ونشاط المنشأة.", "تروح مكتب السجل التجاري المختص وفقًا لعنوان المنشأة وتقدّم المستندات وتقيد."], "note": "لو بتقيد شركة: توثيق عقد التأسيس في المحكمة أو الشهر العقاري أو الهيئة المختصة، وبعدها البطاقة الضريبية، وشهادة مزاولة النشاط من الغرفة التجارية، وبعدها القيد.", "sources": [{"label": "جهاز تنمية التجارة الداخلية — السجل التجاري", "url": "https://www.itda.gov.eg/sgl.aspx"}]}, "notes": ["الترتيب مهم: البطاقة الضريبية الأول، بعدها شهادة الغرفة، بعدها القيد.", "في خدمات إلكترونية كتير على بوابة الجهاز: مستخرج السجل، شهادة بيانات، شهادة سلبية، حجز مواعيد، تعديل بيانات السجل."], "sources": [{"label": "جهاز تنمية التجارة الداخلية — السجل التجاري", "url": "https://www.itda.gov.eg/sgl.aspx"}, {"label": "جهاز تنمية التجارة الداخلية — مركز الخدمات الرقمية", "url": "https://itda.gov.eg/registry.aspx"}]}, {"id": "power-of-attorney", "title": "توكيل رسمي عام", "aka": ["توكيل", "توكيل عام", "توكيل خاص", "شهر عقاري", "توثيق", "وكالة"], "where": "مكتب توثيق الشهر العقاري، وفي مراكز خدمات مصر.", "online": "لأ. التوكيل بيتعمل بحضور الأطراف في مكتب التوثيق.", "docs": {"items": ["صورة ضوئية لبطاقة المواطن.", "صور ضوئية للمحامي أو المحامين.", "سند الصفة عند التوكيل عن الغير."], "sources": [{"label": "مركز خدمات مصر — توكيل رسمي عام", "url": "https://www.khadamatmisr.gov.eg/node/37"}, {"label": "مركز خدمات مصر — توكيل عام قضايا", "url": "https://www.khadamatmisr.gov.eg/node/40"}]}, "fee": {"lines": [{"label": "الرسوم", "value": "الصفحات الرسمية مش بتنشر الرسم"}], "note": "الرسم بيتحدد في مكتب التوثيق حسب نوع التوكيل وعدد الأطراف، واسأل عليه في المكتب قبل ما تروح.", "sources": [{"label": "وزارة العدل — قطاع الشهر العقاري والتوثيق", "url": "https://moj.gov.eg/department/قطاع-الشهر-العقاري-والتوثيق"}]}, "steps": {"items": ["تجهّز صورة بطاقتك وصور المحامي أو المحامين.", "لو بتوكّل عن حد تاني، جهّز سند الصفة.", "تروح مكتب التوثيق أو مركز خدمات مصر وتقدّم."], "note": "الجهة الرسمية مش ناشرة خطوات مرتبة للتوكيل؛ اللي منشور هو المستندات وأماكن التقديم.", "sources": [{"label": "مركز خدمات مصر — توكيل رسمي عام", "url": "https://www.khadamatmisr.gov.eg/node/37"}]}, "notes": ["في أنواع متعددة: توكيل رسمي عام، توكيل عام قضايا، توكيل عام مخصص، توكيل رسمي عام شامل، وتوكيلات خاصة زي البيع وإدارة السيارة.", "خدمات التوثيق متاحة في مراكز خدمات مصر في محافظات مختلفة."], "sources": [{"label": "مركز خدمات مصر — توكيل رسمي عام", "url": "https://www.khadamatmisr.gov.eg/node/37"}, {"label": "مركز خدمات مصر — توكيل عام قضايا", "url": "https://www.khadamatmisr.gov.eg/node/40"}]}, {"id": "family-record", "title": "قيد عائلي أو فردي مميكن", "aka": ["قيد عائلي", "قيد عائلى", "قيد فردي", "قيد الاسرة", "قيد أسرة", "شهادة قيد"], "where": "قطاع الأحوال المدنية والسجلات المدنية، وفي مركز خدمات مصر.", "online": "صورة القيد العائلي المميكن ممكن تتطلب أونلاين من موقع القطاع بحساب.", "docs": {"items": ["صور بطاقات الزوجين.", "قسمية الزواج أو الطلاق.", "شهادات ميلاد الأطفال إن وجد.", "شهادات الوفاة إن وجد."], "sources": [{"label": "مركز خدمات مصر — قيد عائلي مطبوع مسبقًا", "url": "https://www.khadamatmisr.gov.eg/node/66"}]}, "fee": {"lines": [{"label": "الرسوم", "value": "الموقع الرسمي مش بينشر الرسم"}], "note": "الرسم بيتحدد في السجل المدني، ومفيش رقم رسمي منشور.", "sources": [{"label": "قطاع الأحوال المدنية — الأسئلة الشائعة", "url": "https://cso.moi.gov.eg/questions"}]}, "steps": {"items": ["تجهّز المستندات اللي بتخص أسرتك.", "تقدّم في السجل المدني أو مركز خدمات مصر."], "note": "الجهة الرسمية مش ناشرة خطوات مرتبة للقيد العائلي؛ اللي منشور هو المستندات.", "sources": [{"label": "مركز خدمات مصر — قيد عائلي مطبوع مسبقًا", "url": "https://www.khadamatmisr.gov.eg/node/66"}, {"label": "قطاع الأحوال المدنية — دليل الخدمات", "url": "https://cso.moi.gov.eg/about"}]}, "notes": ["القطاع بيصدر قيد الأسرة عائلي وفردي، مميكن، وكذلك باللغات الأجنبية.", "صورة قيد عائلي مميكن ثاني مرة متاحة أونلاين من موقع القطاع."], "sources": [{"label": "قطاع الأحوال المدنية — دليل الخدمات", "url": "https://cso.moi.gov.eg/about"}, {"label": "قطاع الأحوال المدنية — الأسئلة الشائعة", "url": "https://cso.moi.gov.eg/questions"}]}];
+
+const DATA = [{"id":"national-id","title":"بطاقة الرقم القومي","aka":["بطاقه","بطاقة شخصية","البطاقة","رقم قومي","تجديد بطاقة","بدل فاقد بطاقة","بدل تالف بطاقة","استمارة","الرقم القومى"],"where":"مكتب السجل المدني التابع لمحل سكنك. أول مرة لازم تحضر بنفسك عشان التصوير.","online":"جزئيًا. التجديد وبدل الفاقد أونلاين بشروط، وأول مرة لأ.","docs":{"items":["نموذج طلب البطاقة، بتشتريه من المكتب.","مستند إثبات الإقامة: بطاقة الأب أو الأم.","حضور أحد الأقارب حتى الدرجة الرابعة ببطاقته كضامن للشخصية.","في بدل الفاقد أو التالف: البطاقة التالفة، أو محضر إثبات الفقد."],"sources":[{"label":"محافظة الدقهلية — البطاقة","url":"http://www.dakahliya.gov.eg/SitePages/servPoliceDetails.aspx?ID=1"},{"label":"محافظة الدقهلية — بدل فاقد","url":"http://www.dakahliya.gov.eg/SitePages/servPoliceDetails.aspx?ID=2"},{"label":"مركز خدمات مصر: تجديد بطاقة الرقم القومي","url":"https://www.khadamatmisr.gov.eg/node/61"},{"label":"مركز خدمات مصر: بدل فاقد رقم قومي","url":"https://www.khadamatmisr.gov.eg/node/62"}]},"fee":{"lines":[{"label":"الرسوم","value":"الموقع الرسمي مش بينشر الرسم"}],"note":"صفحات المحافظات بتذكر أرقام قديمة من غير تاريخ، فمش بنكتبها. الرسم بيتحدد في السجل المدني حسب نوع الاستمارة، واسأل على الرسم النهائي قبل ما تدفع.","sources":[{"label":"الأحوال المدنية — أسئلة شائعة","url":"https://cso.moi.gov.eg/questions"}]},"steps":{"items":["تشتري النموذج، تملأ البيانات، وتعتمده من جهة الدراسة أو العمل.","تقدّم الطلب للموظف المختص.","تتصور في مكتب السجل.","تستلم البطاقة بعد 15 يومًا من التقديم في المكتب."],"note":"الطلبات اللي بتتعمل من موقع القطاع بتتسلّم في 48 ساعة داخل القاهرة الكبرى و72 ساعة للمحافظات.","sources":[{"label":"محافظة الدقهلية — البطاقة","url":"http://www.dakahliya.gov.eg/SitePages/servPoliceDetails.aspx?ID=1"},{"label":"الأحوال المدنية — أسئلة شائعة","url":"https://cso.moi.gov.eg/questions"}]},"notes":["مدة صلاحية البطاقة 7 سنوات من تاريخ الاستخراج، والتجديد خلال 3 شهور من انتهاء المدة.","أول مرة مينفعش أونلاين: شرط التصوير في السجل المدني التابع لمحل السكن.","بعد مرور 7 سنوات على إصدار البطاقة، بدل الفاقد أو التالف مش أونلاين لمن هم تحت 60 سنة.","المصري المقيم بره مصر ما يقدرش يستخرج البطاقة من خلال الإنترنت."],"sources":[{"label":"الأحوال المدنية — أسئلة شائعة","url":"https://cso.moi.gov.eg/questions"},{"label":"الأحوال المدنية — دليل الخدمات","url":"https://cso.moi.gov.eg/about"},{"label":"مركز خدمات مصر: تجديد بطاقة الرقم القومي","url":"https://www.khadamatmisr.gov.eg/node/61"}]},{"id":"birth-certificate","title":"شهادة ميلاد مميكنة","aka":["شهاده ميلاد","ميلاد","قيد ميلاد","شهادة ميلاد مميكنه","وثيقة ميلاد","بدل فاقد شهادة ميلاد"],"where":"السجل المدني أو قطاع الأحوال المدنية، أو مركز خدمات مصر. ولو بره مصر، السفارة المصرية.","online":"صورة القيد المميكن متاحة من موقع القطاع بحساب، والأسهل إنك تحضر.","docs":{"items":["نموذج 40، بتشتريه وتملأه.","إثبات شخصية مقدم الطلب.","صورة ضوئية من شهادة الميلاد إن وجدت.","في مركز خدمات مصر: بطاقة المواطن."],"sources":[{"label":"محافظة الدقهلية — شهادة الميلاد","url":"http://www.dakahliya.gov.eg/SitePages/servPoliceDetails.aspx?ID=10"},{"label":"مركز خدمات مصر: شهادة ميلاد مميكنة مطبوعة مسبقًا","url":"https://www.khadamatmisr.gov.eg/node/29"}]},"fee":{"lines":[{"label":"الرسوم","value":"الموقع الرسمي مش بينشر الرسم"}],"note":"الرسم بيتحدد في السجل المدني حسب نوع الشهادة، ومفيش رقم رسمي منشور نقدر ننقله.","sources":[{"label":"الأحوال المدنية — أسئلة شائعة","url":"https://cso.moi.gov.eg/questions"}]},"steps":{"items":["تشتري النموذج 40 وتملأ البيانات.","تقدّمه للموظف المختص.","تستلم الشهادة في نفس اليوم."],"note":"","sources":[{"label":"محافظة الدقهلية — شهادة الميلاد","url":"http://www.dakahliya.gov.eg/SitePages/servPoliceDetails.aspx?ID=10"}]},"notes":["اللي يحق له يطلبها: صاحب القيد، أو أحد أصحاب الشأن حتى الدرجة الثالثة، أو من يحمل توكيلًا خاصًا بالتعامل مع الأحوال المدنية.","ممكن تُستخرج لمن ليس لديه بطاقة رقم قومي، بشرط أن تكون شهادة الميلاد المميكنة استُخرجت قبل ذلك.","من بره مصر: السفارة المصرية بتتلقى الطلب وتبعته للقطاع، والشهادة ترجع لها عن طريق وزارة الخارجية."],"sources":[{"label":"محافظة الدقهلية — شهادة الميلاد","url":"http://www.dakahliya.gov.eg/SitePages/servPoliceDetails.aspx?ID=10"},{"label":"الأحوال المدنية — أسئلة شائعة","url":"https://cso.moi.gov.eg/questions"}]},{"id":"death-certificate","title":"شهادة وفاة مميكنة","aka":["شهاده وفاه","وفاة","وفاه","قيد وفاة","وثيقة وفاة"],"where":"السجل المدني أو قطاع الأحوال المدنية، أو مركز خدمات مصر.","online":"صورة قيد الوفاة المميكنة متاحة من موقع القطاع بحساب.","docs":{"items":["بطاقة المواطن."],"sources":[{"label":"مركز خدمات مصر: إصدار شهادة وفاة مميكنة","url":"https://www.khadamatmisr.gov.eg/node/8"}]},"fee":{"lines":[{"label":"الرسوم","value":"الموقع الرسمي مش بينشر الرسم"}],"note":"مفيش رقم رسمي منشور لشهادة الوفاة، والرسم بيتحدد في السجل المدني.","sources":[{"label":"الأحوال المدنية — أسئلة شائعة","url":"https://cso.moi.gov.eg/questions"}]},"steps":{"items":["تقدّم ببطاقة المواطن في السجل المدني أو مركز خدمات مصر.","القطاع بيصدر شهادة الوفاة المميكنة، وكذلك نسخة باللغات الأجنبية لو محتاجها."],"note":"الجهة الرسمية مش ناشرة خطوات مرتبة بالتفصيل لشهادة الوفاة؛ اللي منشور هو المستند والقناة.","sources":[{"label":"الأحوال المدنية — دليل الخدمات","url":"https://cso.moi.gov.eg/about"},{"label":"مركز خدمات مصر: إصدار شهادة وفاة مميكنة","url":"https://www.khadamatmisr.gov.eg/node/8"}]},"notes":["القطاع بيصدر كمان شهادة الوفاة باللغات الأجنبية.","في حالة ساقط قيد الوفاة، القطاع بيفحص الطلب ويتابع استيفاء الأوراق لحين البت فيه."],"sources":[{"label":"الأحوال المدنية — دليل الخدمات","url":"https://cso.moi.gov.eg/about"},{"label":"الأحوال المدنية — أسئلة شائعة","url":"https://cso.moi.gov.eg/questions"}]},{"id":"passport","title":"جواز سفر مصري","aka":["جواز","باسبور","باسبورت","جواز سفر","تجديد جواز","بدل فاقد جواز","جواز مستعجل","جواز مميز"],"where":"الإدارة العامة للجوازات والهجرة والجنسية أو الفرع التابع لمحل إقامتك. مندوبيات الجوازات في المراكز التجارية والوحدات المتنقلة بتقدّم الخدمة المميزة من غير التقيد بمحل الإقامة.","online":"لأ. النموذج بيتملأ بمعرفة صاحب الشأن، والتقديم حضوري.","docs":{"items":["بطاقة الرقم القومي لمن أتم 15 سنة، بشرط تكون سارية والبيانات المثبتة عليها محدّثة.","شهادة الميلاد المميكنة (الرقم القومي) لمن هم أقل من 15 سنة.","شهادة القيد الدراسي للطلبة والطالبات عن العام الدراسي الحالي.","مستند التجنيد للذكور من مواليد 18 مارس 1941، ما عدا من لم يبلغوا 19 سنة.","عدد 3 صور ملونة بخلفية بيضاء مقاس 4×6 حديثة.","وثيقة تأمين لرعاية المسافر بالخارج سارية طول مدة سريان الجواز.","أصل كل مستند وصورة منه للمطابقة، وجواز سفر سابق إن وجد.","الإناث: مستند إثبات الحالة الاجتماعية إن لم تكن مذكورة في البطاقة."],"sources":[{"label":"وزارة الداخلية — مستندات الجواز","url":"https://www.moi.gov.eg/Passports/home/PassportRequiredPapers"},{"label":"مركز خدمات مصر: جواز سفر جديد أو تجديد","url":"https://www.khadamatmisr.gov.eg/node/54"}]},"fee":{"lines":[{"label":"رسم الجواز المميكن","value":"705 ج.م"},{"label":"بدل فاقد أو تالف","value":"1,155 ج.م"},{"label":"خدمة مميزة: استخراج واستلام نفس يوم التقديم","value":"+500 ج.م"},{"label":"خدمة عاجلة: استخراج واستلام يوم العمل التالي","value":"+100 ج.م"}],"note":"الخدمة المميزة متاحة بديوان الإدارة ومندوبيات المراكز التجارية والوحدات المتنقلة. الخدمة العاجلة متاحة بديوان الإدارة وأقسام الجوازات مع الالتزام بالاختصاص المكاني.","sources":[{"label":"وزارة الداخلية — الجوازات","url":"https://moi.gov.eg/passports/home/getpassport"}]},"steps":{"items":["تستلم نموذج 29 جوازات مميكن مجانًا من الإدارة العامة أو أحد فروعها.","تملأ بيانات الصفحة الأولى بنفسك.","تقدّم النموذج مع المستندات وأصولها وصورها للموظف المختص.","تسدد الرسم المقرر.","تستلم الجواز."],"note":"مدة الخدمة العادية مش مذكورة على موقع الوزارة. العاجلة يوم عمل واحد، والمميزة نفس يوم التقديم.","sources":[{"label":"وزارة الداخلية — الجوازات","url":"https://moi.gov.eg/passports/home/getpassport"}]},"notes":["الجواز شخصي لصاحبه فقط، ومينفعش تضيف عليه الزوجة أو الأبناء.","مينفعش تعدّل أو تضيف بيانات على الجواز بعد استخراجه.","مدة الصلاحية 7 سنوات.","المهنة بتتكتب بالعربي بحد أقصى 32 حرف، وبالإنجليزي 35 حرف، والمسافة بين الكلمات بتتحسب حرف.","الزوجات الراغبات في تدوين اسم الزوج بالإنجليزية لازم يقرّوا بذلك على استمارة صرف الجواز."],"sources":[{"label":"وزارة الداخلية — الجوازات","url":"https://moi.gov.eg/passports/home/getpassport"},{"label":"وزارة الداخلية — مستندات الجواز","url":"https://www.moi.gov.eg/Passports/home/PassportRequiredPapers"}]},{"id":"criminal-record","title":"فيش وتشبيه","aka":["فيش","فيشه","تشبيه","تشبية","صحيفة الحالة الجنائية","حالة جنائية","فيش جنائي","فيش وتشبية"],"where":"220 موقع إصدار مميكن في مراكز وأقسام الشرطة على مستوى الجمهورية، من غير التقيد بمحل السكن.","online":"نعم، لمن سبق تسجيل بصماتهم في القاعدة، والتسليم لمحل الإقامة عن طريق هيئة البريد المصري.","docs":{"items":["بطاقة الرقم القومي لمن بلغ 16 عامًا، أو جواز سفر سارٍ.","شهادة ميلاد لمن هم دون 16 عامًا.","صورة فوتوغرافية مقاس 4×6 لراغبي استخراج الصحيفة الورقية.","بطاقة إقامة للأجانب المقيمين داخل البلاد."],"sources":[{"label":"وزارة الداخلية — الأمن العام","url":"https://www.moi.gov.eg/PublicSecurity/Home/Department1"}]},"fee":{"lines":[{"label":"مميكنة (بالماسح الضوئي)","value":"42 ج.م + 5 ج.م طابع الشهيد"},{"label":"ورقية عاجلة (حمراء)","value":"27 ج.م + 5 ج.م طابع الشهيد"},{"label":"ورقية عادية (خضراء)","value":"23 ج.م + 5 ج.م طابع الشهيد"},{"label":"مميكنة من خلال الإنترنت","value":"84 ج.م شاملة التوصيل بالبريد + 5 ج.م طابع الشهيد"}],"note":"الأسعار دي منشورة على صفحة الوزارة نفسها، وهي المرجع.","sources":[{"label":"وزارة الداخلية — الأمن العام","url":"https://www.moi.gov.eg/PublicSecurity/Home/Department1"}]},"steps":{"items":["تروح أقرب موقع إصدار مميكن ببطاقتك، من غير التقيد بمحل السكن.","بتتاخد البصمات بالجهاز، وبتتصور بكاميرا متصلة بوحدة الإصدار.","الصحيفة بتتسلّم خلال 24 ساعة."],"note":"لو بتطلبها أونلاين، لازم تكون بصماتك متسجلة قبل كده.","sources":[{"label":"وزارة الداخلية — الأمن العام","url":"https://www.moi.gov.eg/PublicSecurity/Home/Department1"}]},"notes":["الصحيفة الورقية بتتاخد من مراكز وأقسام الشرطة بمديريات الأمن.","لو بصماتك مسجلة، الطلب أونلاين وبيوصل بالبريد لمحل الإقامة."],"sources":[{"label":"وزارة الداخلية — الأمن العام","url":"https://www.moi.gov.eg/PublicSecurity/Home/Department1"},{"label":"مركز خدمات مصر: فيش جنائي مستعجل","url":"https://www.khadamatmisr.gov.eg/node/14"}]},{"id":"driving-license","title":"رخصة قيادة خاصة","aka":["رخصة","رخصه","رخصة قيادة","رخصة سواقة","قيادة","سواقة","ليسن"],"where":"قسم مرور محل إقامتك.","online":"لأ. التقديم والاختبارات في المرور.","docs":{"items":["بطاقة الرقم القومي، لإثبات الشخصية ومحل الإقامة.","4 صور شمسية حديثة.","ما يفيد الحصول على شهادة إتمام مرحلة دراسية أو شهادة محو الأمية من الهيئة العامة لمحو الأمية وتعليم الكبار.","إثبات اللياقة الطبية بشهادتين طبيتين (باطني وعيون) مع تحديد فصيلة الدم.","نموذج 256 مرور ونموذج الاختبار الشفهي."],"sources":[{"label":"محافظة الإسكندرية — رخصة القيادة"}]},"fee":{"lines":[{"label":"الرسوم","value":"الموقع الرسمي مش بينشر رقم إجمالي"}],"note":"من أول أكتوبر 2026 اتطبق نظام الشباك الواحد: بتدفع قيمة الخدمة المعلنة على اللوحة الإرشادية في وحدة المرور حسب نوع الرخصة، بالتحصيل الإلكتروني، وممنوع دفع أي مبالغ تانية تحت أي مسمى غير المخالفات.","sources":[{"label":"وزارة الداخلية — بيان 30 سبتمبر 2026","url":"https://moi.gov.eg/news/getdetails?newsId=e59ca651-7f58-45c2-9ffe-62481b6dd47f"},{"label":"بوابة مرور مصر — جدول الرسوم","url":"https://traffic.moi.gov.eg/Arabic/OurServices/InfoServices/TrafficLaw/Pages/Fees-tax-table.aspx"}]},"steps":{"items":["تجهّز الشهادتين الطبيتين وشهادة التعليم أو محو الأمية والصور.","تقدّم في مرور محل إقامتك وتشتري النموذج 256 مرور.","تعدّي الاختبار النظري والعملي في القيادة وقواعد وآداب المرور.","تسدد قيمة الخدمة المعلنة في وحدة المرور وتستلم الرخصة."],"note":"السن لا يقل عن 18 عامًا.","sources":[{"label":"محافظة الإسكندرية — رخصة القيادة"},{"label":"وزارة الداخلية — بيان 30 سبتمبر 2026","url":"https://moi.gov.eg/news/getdetails?newsId=e59ca651-7f58-45c2-9ffe-62481b6dd47f"}]},"notes":["من أكتوبر 2026 اتلغى شرط تقديم معدات السلامة والطوارئ (طفاية الحريق، حقيبة الإسعافات، المثلث العاكس) عند الإصدار أو التجديد.","جدول الرسوم في قانون المرور فيه أرقام قديمة، فمش بنكتبها كتكلفة. الرقم اللي بيتحسب هو المعلن في الوحدة."],"sources":[{"label":"وزارة الداخلية — بيان 30 سبتمبر 2026","url":"https://moi.gov.eg/news/getdetails?newsId=e59ca651-7f58-45c2-9ffe-62481b6dd47f"}]},{"id":"tax-card","title":"بطاقة ضريبية","aka":["بطاقه ضريبية","ضريبية","ضريبة","شهادة تسجيل ضريبي","بطاقة ضريبيه"],"where":"المنظومة الضريبية الإلكترونية، أو المكاتب الأمامية، أو المأمورية المختصة للمأموريات غير المدمجة.","online":"نعم، التقديم على المنظومة الإلكترونية لحظي.","docs":{"items":["بطاقة الرقم القومي أو جواز السفر.","عقد شركات الأشخاص، أو قرار التأسيس لشركات الأموال.","السجل التجاري إن وجد.","عقد الإيجار أو التمليك.","البطاقة الاستيرادية أو التصديرية إن وجدت.","توكيل أو تفويض مصدق على صحة توقيع مصدره من أحد البنوك.","إثبات القيد في النقابة ورقم قيد مزاولة المهنة في الأنشطة اللي بتتطلب كده."],"sources":[{"label":"مصلحة الضرائب — دليل الخدمات","url":"https://portal.eta.gov.eg/sites/default/files/2025-08/guide.of_.the_.egyptian.tax_.authority.services.second%20edition.pdf"}]},"fee":{"lines":[{"label":"رسوم الخدمة","value":"لا توجد رسوم"}],"note":"نفس الشيء في التجديد وبدل الفاقد والتالف: لا توجد رسوم.","sources":[{"label":"مصلحة الضرائب — دليل الخدمات","url":"https://portal.eta.gov.eg/sites/default/files/2025-08/guide.of_.the_.egyptian.tax_.authority.services.second%20edition.pdf"}]},"steps":{"items":["تقدّم بنموذج 1 تسجيل للشخص الطبيعي، أو نموذج 2 للشخص الاعتباري، مع المستندات، خلال 30 يومًا من مزاولة النشاط أو الخضوع لضريبة القيمة المضافة.","بيتم مراجعة الطلب والتحقق من البيانات. لو ناقص، بيوصلك إخطار على صفحتك لاستيفاء البيانات.","لو الطلب مستوفي، بيتم إصدار رقم التسجيل (البطاقة الضريبية) وشهادة القيمة المضافة خلال 5 أيام عمل."],"note":"التسجيل الجديد بيستدعي زيارة ميدانية لمقر المنشأة.","sources":[{"label":"مصلحة الضرائب — دليل الخدمات","url":"https://portal.eta.gov.eg/sites/default/files/2025-08/guide.of_.the_.egyptian.tax_.authority.services.second%20edition.pdf"}]},"notes":["مدة سريان البطاقة وشهادة التسجيل 5 سنوات من تاريخ الإصدار.","في بدل الفاقد: محضر شرطة بالفقد. وفي التجديد أو بدل التالف: بتسلّم الأصل في المكاتب الأمامية."],"sources":[{"label":"مصلحة الضرائب — دليل الخدمات","url":"https://portal.eta.gov.eg/sites/default/files/2025-08/guide.of_.the_.egyptian.tax_.authority.services.second%20edition.pdf"}]},{"id":"commercial-register","title":"سجل تجاري","aka":["سجل","سجل تجارى","قيد سجل","منشأة فردية","شركة","مستخرج سجل تجاري"],"where":"مكتب السجل التجاري المختص وفقًا لعنوان المنشأة. وفي خدمات إلكترونية على بوابة الجهاز.","online":"جزئيًا. في خدمات زي مستخرج السجل وشهادة البيانات أونلاين، والقيد نفسه في المكتب.","docs":{"items":["أصل أو صورة بطاقة الرقم القومي حسب الأحوال.","صورة البطاقة الضريبية بعد الاطلاع على الأصل.","صورة توكيل رسمي بعد الاطلاع على الأصل، حال وجود وكيل عن صاحب المنشأة.","موافقات وتراخيص بعض الجهات، في حالة ممارسة أنشطة معينة."],"sources":[{"label":"جهاز تنمية التجارة — السجل التجاري","url":"https://www.itda.gov.eg/sgl.aspx"}]},"fee":{"lines":[{"label":"الرسوم","value":"الجهاز مش بينشرها على صفحة الخدمة"}],"note":"الرسوم بتتحسب حسب نوع الخدمة والقيد، وبتتدفع في خطوة السداد على البوابة الإلكترونية أو في المكتب.","sources":[{"label":"جهاز تنمية التجارة — الخدمات الرقمية","url":"https://itda.gov.eg/registry.aspx"}]},"steps":{"items":["تستخرج البطاقة الضريبية من مأمورية الضرائب المختصة بمقر النشاط.","تستخرج شهادة مزاولة النشاط من الغرفة المختصة، طبقًا لعنوان ونشاط المنشأة.","تروح مكتب السجل التجاري المختص وفقًا لعنوان المنشأة وتقدّم المستندات وتقيد."],"note":"لو بتقيد شركة: توثيق عقد التأسيس في المحكمة أو الشهر العقاري أو الهيئة المختصة، وبعدها البطاقة الضريبية، وشهادة مزاولة النشاط من الغرفة التجارية، وبعدها القيد.","sources":[{"label":"جهاز تنمية التجارة — السجل التجاري","url":"https://www.itda.gov.eg/sgl.aspx"}]},"notes":["الترتيب مهم: البطاقة الضريبية الأول، بعدها شهادة الغرفة، بعدها القيد.","في خدمات إلكترونية كتير على بوابة الجهاز: مستخرج السجل، شهادة بيانات، شهادة سلبية، حجز مواعيد، تعديل بيانات السجل."],"sources":[{"label":"جهاز تنمية التجارة — السجل التجاري","url":"https://www.itda.gov.eg/sgl.aspx"},{"label":"جهاز تنمية التجارة — الخدمات الرقمية","url":"https://itda.gov.eg/registry.aspx"}]},{"id":"power-of-attorney","title":"توكيل رسمي عام","aka":["توكيل","توكيل عام","توكيل خاص","شهر عقاري","توثيق","وكالة"],"where":"مكتب توثيق الشهر العقاري، وفي مراكز خدمات مصر.","online":"لأ. التوكيل بيتعمل بحضور الأطراف في مكتب التوثيق.","docs":{"items":["صورة ضوئية لبطاقة المواطن.","صور ضوئية للمحامي أو المحامين.","سند الصفة عند التوكيل عن الغير."],"sources":[{"label":"مركز خدمات مصر: توكيل رسمي عام","url":"https://www.khadamatmisr.gov.eg/node/37"},{"label":"مركز خدمات مصر: توكيل عام قضايا","url":"https://www.khadamatmisr.gov.eg/node/40"}]},"fee":{"lines":[{"label":"الرسوم","value":"الصفحات الرسمية مش بتنشر الرسم"}],"note":"الرسم بيتحدد في مكتب التوثيق حسب نوع التوكيل وعدد الأطراف، واسأل عليه في المكتب قبل ما تروح.","sources":[{"label":"وزارة العدل — الشهر العقاري","url":"https://moj.gov.eg/department/قطاع-الشهر-العقاري-والتوثيق"}]},"steps":{"items":["تجهّز صورة بطاقتك وصور المحامي أو المحامين.","لو بتوكّل عن حد تاني، جهّز سند الصفة.","تروح مكتب التوثيق أو مركز خدمات مصر وتقدّم."],"note":"الجهة الرسمية مش ناشرة خطوات مرتبة للتوكيل؛ اللي منشور هو المستندات وأماكن التقديم.","sources":[{"label":"مركز خدمات مصر: توكيل رسمي عام","url":"https://www.khadamatmisr.gov.eg/node/37"}]},"notes":["في أنواع متعددة: توكيل رسمي عام، توكيل عام قضايا، توكيل عام مخصص، توكيل رسمي عام شامل، وتوكيلات خاصة زي البيع وإدارة السيارة.","خدمات التوثيق متاحة في مراكز خدمات مصر في محافظات مختلفة."],"sources":[{"label":"مركز خدمات مصر: توكيل رسمي عام","url":"https://www.khadamatmisr.gov.eg/node/37"},{"label":"مركز خدمات مصر: توكيل عام قضايا","url":"https://www.khadamatmisr.gov.eg/node/40"}]},{"id":"family-record","title":"قيد عائلي أو فردي مميكن","aka":["قيد عائلي","قيد عائلى","قيد فردي","قيد الاسرة","قيد أسرة","شهادة قيد"],"where":"قطاع الأحوال المدنية والسجلات المدنية، وفي مركز خدمات مصر.","online":"صورة القيد العائلي المميكن ممكن تتطلب أونلاين من موقع القطاع بحساب.","docs":{"items":["صور بطاقات الزوجين.","قسمية الزواج أو الطلاق.","شهادات ميلاد الأطفال إن وجد.","شهادات الوفاة إن وجد."],"sources":[{"label":"مركز خدمات مصر: قيد عائلي مطبوع مسبقًا","url":"https://www.khadamatmisr.gov.eg/node/66"}]},"fee":{"lines":[{"label":"الرسوم","value":"الموقع الرسمي مش بينشر الرسم"}],"note":"الرسم بيتحدد في السجل المدني، ومفيش رقم رسمي منشور.","sources":[{"label":"الأحوال المدنية — أسئلة شائعة","url":"https://cso.moi.gov.eg/questions"}]},"steps":{"items":["تجهّز المستندات اللي بتخص أسرتك.","تقدّم في السجل المدني أو مركز خدمات مصر."],"note":"الجهة الرسمية مش ناشرة خطوات مرتبة للقيد العائلي؛ اللي منشور هو المستندات.","sources":[{"label":"مركز خدمات مصر: قيد عائلي مطبوع مسبقًا","url":"https://www.khadamatmisr.gov.eg/node/66"},{"label":"الأحوال المدنية — دليل الخدمات","url":"https://cso.moi.gov.eg/about"}]},"notes":["القطاع بيصدر قيد الأسرة عائلي وفردي، مميكن، وكذلك باللغات الأجنبية.","صورة قيد عائلي مميكن ثاني مرة متاحة أونلاين من موقع القطاع."],"sources":[{"label":"الأحوال المدنية — دليل الخدمات","url":"https://cso.moi.gov.eg/about"},{"label":"الأحوال المدنية — أسئلة شائعة","url":"https://cso.moi.gov.eg/questions"}]}];
 const CHECKED = "22 ديسمبر 2026";
 const cards = Array.from(document.querySelectorAll('#list .card'));
+const tocRows = Array.from(document.querySelectorAll('#contents .toc li'));
 const emptyBox = document.getElementById('empty');
 const countEl = document.getElementById('count');
 const input = document.getElementById('q');
@@ -491,6 +895,7 @@ function render(query) {
   cards.forEach((card, index) => {
     const visible = matches(DATA[index], query);
     card.hidden = !visible;
+    if (tocRows[index]) tocRows[index].hidden = !visible;
     if (visible) shown += 1;
   });
   emptyBox.hidden = shown > 0;
@@ -509,6 +914,19 @@ document.querySelectorAll('.chip[data-q]').forEach((chip) => {
 });
 document.getElementById('reset').addEventListener('click', () => { input.value = ''; render(''); input.focus(); });
 render('');
+
+const spy = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (!entry.isIntersecting) return;
+    const id = entry.target.id;
+    document.querySelectorAll('#contents .toc li').forEach((li) => {
+      const link = li.querySelector('a');
+      li.classList.toggle('is-current', !!link && link.getAttribute('href') === '#' + id);
+    });
+  });
+}, { rootMargin: '-45% 0px -50% 0px' });
+cards.forEach((c) => spy.observe(c));
+
 </script>
 </body>
 </html>
